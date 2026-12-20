@@ -284,3 +284,5 @@ horse.visceral.central-canal|Central canal|equine-atlas|MRI|horse.visceral.centr
 horse.visceral.subfornical-organ|Subfornical organ|equine-atlas|MRI|horse.visceral.subfornical-organ
 horse.visceral.stria-terminalis|Stria terminalis|equine-atlas|MRI|horse.visceral.stria-terminalis
 horse.visceral.rhinocele|Rhinocele|equine-atlas|MRI|horse.visceral.rhinocele
+swine.skeletal.skull|Cranium|axial|scan|swine.skeletal.skull
+swine.skeletal.mandible|Mandibula|axial|scan|swine.skeletal.mandible

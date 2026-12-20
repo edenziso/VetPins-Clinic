@@ -22,3 +22,5 @@ cow.skeletal.ulna.L|Ulna|2|FORELIMB|Huis van Hilde
 cow.skeletal.os-coxae.L|Os coxae|2|HINDLIMB|Huis van Hilde
 cow.skeletal.femur.L|Os femoris|3|HINDLIMB|Huis van Hilde
 cow.skeletal.tibia.L|Tibia|3|HINDLIMB|Huis van Hilde
+swine.skeletal.skull|Cranium|3|SKULL|MRI PAS 171882
+swine.skeletal.mandible|Mandibula|5|SKULL|MRI PAS 171882

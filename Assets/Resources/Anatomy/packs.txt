@@ -15,3 +15,4 @@ mini-3|mini-3-62f43de104e84c25.bin|3008213
 pig-0|pig-0-b2240eecfcc25b72.bin|819278
 piglet-3|piglet-3-03112f068b5932c2.bin|5257177
 swine-3|swine-3-28c4c5c768953583.bin|46182
+swine-0|swine-0-c0364f615096878f.bin|10287155

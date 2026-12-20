@@ -10,7 +10,8 @@ David André Barrière, Mathilde Valenchon, Ludovic Calandreau, Léa Lansade and
 
 Both MRI sources use marching cubes at the half-voxel binary transition with no added anatomical features. Voxel coordinates were transformed with the source affine into millimetres, then rescaled and reoriented for Unity. The models can be rotated freely. Numbered views do not assert an anatomical orientation.
 
-1. Licenses/restrictions placed on the data: Data to be used for research and teaching purposes. These data are shared under a CC0 1.0 Universal (CC0 1.0) Public Domain Dedication. Materials may be copied, modified and distributed without permission. The original authors would like to have the data cited as: Johnson, Philippa J., Valentin Janvier, Wen-Ming Luh, Marnie Fitz-Maurice, Teresa Southard, Erica F. Barry. (2019) Equine Stereotactic Population Average Brain Atlas with Neuroanatomic Correlation [datset]. Cornell University Library eCommons Repository. https://doi.org/10.7298/cyrs-7b51
+1. Licenses/restrictions placed on the data: Data to be used for research and teaching purposes. These data are shared under a CC0 1.0 Universal (CC0 1.0) Public Domain Dedication. Materials may be copied, modified and distributed without permission. The original authors would like to have the data cited as: Johnson, Philippa J., Valentin Janvier, Wen-Ming Luh, Marnie Fitz-Maurice, Teresa Southard, Erica F. Barry. (2019) Equine Stereotactic Population Average Brain Atlas with Neuroanatomic Correlation [datset]. Cornell University Library eCommons Repository. https://doi.org/10.7298/cyrs-7b51
+
 
 Cornell University https://ecommons.cornell.edu/items/version/232
 University of Illinois, Conrad et al. (2014), https://doi.org/10.1371/journal.pone.0107650. Piglet Brain MRI Atlas v1.2, CC0, https://github.com/Nutrition-Health-Neuroscience-DilgerLab/pig-brain-atlas-v1.2
@@ -425,3 +426,4 @@ The comparative build also uses the Hilde, VHL, OVC, Sarajevo and Cornell assets
 ## Additional laser reconstructions
 
 Rachel Nordberg, Andrew Kim, Justin Hight, Rithika Meka, Benjamin Elder, Jerry Hu and Kyriacos Athanasiou (2022). [Digital reconstructions of Yucatan minipig vertebrae, version 1](https://doi.org/10.17632/7s6k7vftrk.1). Mendeley Data. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All twelve original binary STL files were checked against the repository SHA-256 list. Conversion to Unity mesh buffers indexed identical positions, scaled coordinates, reflected Z, reversed triangle winding and regenerated normals. Level and sex labels follow the original filenames. No anatomical landmark annotations were supplied for these specimens.
+Mammal Research Institute, Polish Academy of Sciences (2022), Sus domestica 171882, v1.2. Split and simplified from the articulated scan, axes converted. Physical units unconfirmed.|https://doi.org/10.48370/OFD/BZJSSC|CC BY 4.0|https://creativecommons.org/licenses/by/4.0/

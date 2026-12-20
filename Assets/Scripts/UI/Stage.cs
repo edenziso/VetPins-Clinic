@@ -80,7 +80,7 @@ public partial class VetPins
         {
             T(new(154, 207, 213, 62), Prompt(), 21);
             T(new(196, 270, 164, 87),
-              animal == 6           ? "Identify the traced branch."
+              selected.region == "vagus"           ? "Identify the traced branch."
               : question.layer == 5 ? "Branch diagram"
               : timed               ? "Enter the study label."
                                     : "Inspect the model and choose an answer.",
@@ -254,6 +254,8 @@ public partial class VetPins
         string info = animal == 1 ? "Sus scrofa research template"
                                   : selected.region.Replace("-", " ") + "\n" +
                                         (related.Count > 0 ? related.Count + " landmarks" : "Study scan");
+        if (animal == 6)
+            info = "MRI PAS 171882\nPhysical scale unverified";
         if (selected.family == "scapula")
             info = "A flat, triangular bone in the shoulder region.";
         T(new(1204, 369, 191, 151), info, 19, dark, true);
@@ -265,6 +267,11 @@ public partial class VetPins
                 StartDeck(related.OrderBy(p => UnityEngine.Random.value).ToList(), false);
                 return;
             }
+        }
+        else if (animal == 6 && layer == 0)
+        {
+            if (Btn(1079, 538, 318, 64, "Pin Test   ›", 1, 23))
+                StartDeck(active.Where(p => items.ContainsKey(p.id)).OrderBy(p => p != selected).ToList(), false);
         }
         else if (Btn(1079, 538, 318, 64, "Course index   ›", 1, 23))
             Go(7);

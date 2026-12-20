@@ -33,7 +33,7 @@ public partial class VetPins
     {
         Go(1, g == 0 ? null : parts.Values.First(p => Group(p) == g));
     }
-    string Prompt() => animal == 6                              ? "Which vagal branch is pinned?"
+    string Prompt() => selected.region == "vagus"                              ? "Which vagal branch is pinned?"
                        : question.fidelity == "MRI"             ? "Which MRI region is pinned?"
                        : question.layer == 4                    ? "Which joint is shown?"
                        : question.layer == 1                    ? "Which muscle is pinned?"
@@ -41,7 +41,7 @@ public partial class VetPins
                                                                 : "Which bone is marked by the pin?";
     void SystemCard()
     {
-        if (animal != 6 &&
+        if (selected.region != "vagus" &&
             (layer == 1 ||
              layer == 2 && active.Count(q => q.region == selected.region && q.layer == layer) > 1) &&
             Btn(1091, 651, 295, 58, isolate ? "Show in context" : "Isolate", 3, 21))
@@ -150,7 +150,7 @@ public partial class VetPins
                 ? cam.WorldToViewportPoint(selected.obj.transform.TransformPoint(selected.mesh.bounds.center))
             : joint ? cam.WorldToViewportPoint(selected.obj.transform.TransformPoint(contacts[selected.id]))
                     : new Vector3(.5f, .5f, 0);
-        if (animal == 6)
+        if (selected.region == "vagus")
             t = cam.WorldToViewportPoint(selected.obj.transform.TransformPoint(contacts[selected.id]));
         RaycastHit hit = default;
         float best = float.MaxValue;
@@ -206,7 +206,7 @@ public partial class VetPins
                 }
             Debug.Log("Compartment margin " + selected.id + " " + margin);
         }
-        if (animal == 6 && hit.collider)
+        if (selected.region == "vagus" && hit.collider)
         {
             float delta = Mathf.Abs(selected.obj.transform.InverseTransformPoint(hit.point).y -
                                     contacts[selected.id].y);

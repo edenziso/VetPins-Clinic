@@ -60,7 +60,7 @@ public partial class VetPins
         flags = new bool[deck.Count];
         options =
             deck.Select(p => this.items.Values
-                                 .Where(q => (!Atlas(p) && p.animal != 6 ||
+                                 .Where(q => (!Atlas(p) && p.region != "vagus" ||
                                               q.animal == p.animal && q.region == p.region) &&
                                              Group(q) == Group(p) && Detail(q) == Detail(p) &&
                                              q.nav != p.nav &&
@@ -227,7 +227,7 @@ public partial class VetPins
                 if (Choice(i, option, answers[index] == option))
                     answers[index] = option;
             }
-            if (question.animal == 6)
+            if (question.region == "vagus")
                 T(new(1040, 473, 348, 96), "SPARC 287  •  Pig 1\nMicro-CT segment of the left vagus", 19,
                   green);
             if (question.region == "tissue-map")
@@ -519,7 +519,7 @@ public partial class VetPins
                 Check(Vector3.Distance(selected.obj.transform.InverseTransformPoint(moved), local) < .00001f);
             }
             Check(options[i].Distinct().Count() ==
-                      (question.region == "tissue-map" || question.animal == 6 ? 2 : 4) &&
+                      (question.region == "tissue-map" || question.region == "vagus" ? 2 : 4) &&
                   options[i].Count(t => Match(t, question.nav)) == 1);
             answers[i] = question.nav;
         }

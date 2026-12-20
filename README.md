@@ -31,7 +31,7 @@ I connected each practice attempt to a review plan so that a missed question giv
 
 ## Evidence and next steps
 
-The original technical audit covered 238 targets. A [repeat Unity check](docs/audits/PinTest231.csv) covered all **231 active targets**. See [scale and source notes](docs/sources/Scale.md). In a separate [source review of 85 questions](docs/audits/PinEvidence85.csv), 78 remained eligible for new mixed sessions and 7 were held. These checks cover software behavior and source mapping. Independent anatomy review and student learning outcomes are still pending.
+The original technical audit covered 238 targets. A [repeat Unity check](docs/audits/PinTest233.csv) covered all **233 active targets**. See [scale and source notes](docs/sources/Scale.md). In a separate [source review of 85 questions](docs/audits/PinEvidence85.csv), 78 remained eligible for new mixed sessions and 7 were held. These checks cover software behavior and source mapping. Independent anatomy review and student learning outcomes are still pending.
 
 [How I would measure retention](docs/PRODUCT.md#how-i-would-measure-learning) · [Review logic](Assets/Scripts/Learning/Coach.cs) · [Answer matching](Assets/Scripts/Learning/AnswerNames.cs)
 

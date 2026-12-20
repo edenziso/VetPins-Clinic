@@ -1,0 +1,6 @@
+BasedOnStyle: Microsoft
+Language: CSharp
+ColumnLimit: 110
+IndentWidth: 4
+AllowShortFunctionsOnASingleLine: Empty
+SortIncludes: Never

@@ -7,7 +7,7 @@
   "private": true,
   "scripts": {
     "test": "python3 scripts/check.py",
-    "package": "npm test && python3 package.py Hosting && node bundle.mjs",
+    "package": "npm test && python3 scripts/package.py Hosting && node scripts/bundle.mjs",
     "start": "python3 -m http.server 8798 --bind 127.0.0.1 --directory Hosting/public"
   }
 }

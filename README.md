@@ -1,71 +1,42 @@
 # VetPins Clinic
 
-[Play VetPins Clinic](https://vetpins-clinic-8d73c.web.app/) · [Anatomy sources](docs/sources/SystemCredits.md) · [Pin review](docs/audits/PinEvidence85.csv)
+**A 3D practice lab for veterinary anatomy exams** · Product case study by [@edenziso](https://github.com/edenziso)
 
-VetPins Clinic is a Unity WebGL study game for veterinary anatomy students. Rotate and zoom a specimen in the lab, practice identifying automatically placed pins, then take a timed mixed exam with typed answers.
+[Play in your browser](https://vetpins-clinic-8d73c.web.app/) · [Read the product case study](docs/PRODUCT.md) · [Build locally](docs/DEVELOPMENT.md)
 
-## How it works
+[![VetPins Pin Test showing a pinned anatomical structure alongside four answer choices](docs/images/pin-test.png)](https://vetpins-clinic-8d73c.web.app/)
 
-- **Start** opens the clinic directly. Guest progress is stored in this browser. Clearing site data removes it. Cross-device sync is disabled.
-- **Study** loads the required model pack on demand. Drag to rotate, right-drag to pan and scroll to zoom.
-- **Pin Test** gives multiple-choice practice with feedback. **Exam Mode** mixes ten pins in ten minutes and grades answers on submission.
-- **My Progress** prioritizes mistakes, skipped questions, flagged structures and items due for review.
+## The student problem
 
-## Build and run locally
+Recognizing a bone in a labeled diagram is different from naming a small landmark on a rotated specimen. After a wrong answer, a student also needs to know what to revisit before the exam.
 
-Use Unity **6000.7.0f1** with WebGL Build Support, Python 3.9+, Node.js 22+ and npm. Run commands in the repository root.
+I designed VetPins around two questions students can answer in one session. **Can I name this structure without a label? What should I practice next?**
 
-1. Install dependencies and validate the data.
+## Try it in two minutes
 
-   ```sh
-   npm ci
-   npm test
-   ```
+1. Choose **Start → Study**. Drag to rotate a specimen and scroll to zoom.
+2. Open **Pin Test**. Identify the structure at the tip of the pin, check your answer and read the feedback.
+3. Check **My Progress** to see what needs another attempt. For a harder test, **Exam Mode** mixes ten typed questions in ten minutes.
 
-2. Open the project in Unity, switch the build target to WebGL and choose **VetPins → Build WebGL**. This regenerates the Lab scene and writes to `../cloud-build`. Alternatively, set `UNITY` to the editor executable and run the following with the editor closed.
+[See the clinic menu](docs/images/clinic.png)
 
-   ```sh
-   "$UNITY" -batchmode -nographics -quit -buildTarget WebGL -projectPath "$PWD" -executeMethod BuildLab.Build -logFile -
-   ```
+## Product decisions
 
-3. Package the web player and serve it over HTTP.
+| Decision | Why it matters | Cost or constraint |
+| --- | --- | --- |
+| Let students start immediately | A classmate can try the game from a link | Progress stays in that browser |
+| Mix species and topics in the exam | A category picker can give away part of the answer | Students use Study for focused exploration |
+| Accept equivalent names and preserve anatomical qualifiers | A valid synonym earns credit. A missing muscle head can change the answer | Accepted names need review as the bank grows |
+| Hold ambiguous targets out of mixed exams | A plausible-looking pin can still teach the wrong label | Seven muscle targets remain on hold |
 
-   ```sh
-   npm run package
-   npm start
-   ```
+## Evidence and next steps
 
-   Open [localhost:8798](http://localhost:8798). Check that Start leads directly to the menu, a model loads in Study and Pin Test grades an answer. Use a clean checkout for releases to avoid stale hashed files.
+The technical audit covered **238 pin targets**. In a separate [source review of 85 questions](docs/audits/PinEvidence85.csv), 78 remained eligible for new mixed sessions and 7 were held. These checks cover software behavior and source mapping. Independent anatomy review and student learning outcomes are still pending.
 
-## Repository map
+[How I would measure retention](docs/PRODUCT.md#how-i-would-measure-learning) · [Review logic](Assets/Scripts/Learning/Coach.cs) · [Answer matching](Assets/Scripts/Learning/AnswerNames.cs)
 
-| Path | Contents |
-| --- | --- |
-| [Assets](Assets) | Unity scenes, C# scripts, interface artwork and WebGL bridge |
-| [PinTest.cs](Assets/PinTest.cs) and [AnswerNames.cs](Assets/AnswerNames.cs) | Pin selection, grading, aliases and targets held for review |
-| [AnswerNames.txt](Assets/Resources/AnswerNames.txt) | Canonical terms followed by accepted alternatives, separated by pipes |
-| [Coach.cs](Assets/Coach.cs) | Review scheduling and study recommendations |
-| [rawModels](rawModels) | Binary model packs indexed by [packs.txt](Assets/Resources/Anatomy/packs.txt) |
-| [Hosting](Hosting) | Firebase Hosting configuration, Firestore rules and public credits |
-| [docs](docs) | Source attribution, model registers and audit evidence |
+## Built with
 
-## Content review
+Unity and C# for the 3D experience, WebGL for browser delivery and Firebase Hosting for distribution. The project includes 17 model packs loaded on demand.
 
-Run `npm test` after editing the data. It checks pack hashes and sizes, alias groups and the 85-row audit snapshot. It does not establish anatomical accuracy. After changing geometry, recheck the pin triangles, first visible hit and distractors in Unity. Keep the head, side or vertebral level when a question distinguishes those structures.
-
-The [85-question review](docs/audits/PinEvidence85.csv) records seven ambiguous muscle targets held out of new mixed sessions. Faculty review remains pending. This is study material, not a clinical reference.
-
-## Accounts and deployment
-
-The default guest build needs no Firebase account configuration. To restore the optional account flow, supply your own Firebase web app configuration in `firebase-config.json`, create an empty `accounts.enabled` file in the root, then rebuild Unity and repackage. Both files are ignored by Git. Test authentication and owner-only Firestore access with the emulator before enabling this in production. The live integration test writes to the configured backend and is not part of `npm test`.
-
-To deploy a tested build, sign in with the Firebase CLI and set `FIREBASE_PROJECT_ID` to the intended project. Only the public folder is served.
-
-```sh
-cd Hosting
-firebase deploy --only hosting --project "$FIREBASE_PROJECT_ID"
-```
-
-## Attribution and redistribution
-
-Check the [model credits](docs/sources/ModelCredits.md), [atlas sources](docs/sources/AtlasCredits.md), [system credits](docs/sources/SystemCredits.md) and [font license](Hosting/public/Nunito-license.txt). Some assets have noncommercial or share-alike conditions. Keep attribution with the build and review the rights for each asset before redistribution.
+[Engineering guide](docs/DEVELOPMENT.md) · [Model credits](docs/sources/ModelCredits.md) · [Atlas sources](docs/sources/AtlasCredits.md) · [Additional credits](docs/sources/SystemCredits.md)

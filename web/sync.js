@@ -1,7 +1,7 @@
 import {initializeApp} from 'firebase/app';
 import {initializeAuth,browserSessionPersistence,createUserWithEmailAndPassword,signInWithEmailAndPassword,signOut,sendPasswordResetEmail,connectAuthEmulator} from 'firebase/auth';
 import {getFirestore,getDoc,doc,runTransaction,serverTimestamp,connectFirestoreEmulator} from 'firebase/firestore/lite';
-import config from './firebase-config.json';
+import config from '../firebase-config.json';
 
 const app=initializeApp(EMULATED?{...config,projectId:'demo-vetpins',apiKey:'fake-api-key'}:config);
 const auth=initializeAuth(app,{persistence:browserSessionPersistence});

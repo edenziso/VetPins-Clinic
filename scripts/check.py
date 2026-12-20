@@ -1,6 +1,7 @@
 """Verify model packs and quiz data before building or publishing."""
 import csv
 import hashlib
+import re
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -42,3 +43,18 @@ require(len({r["ID"] for r in audit}) == len(audit) == 85, "Incomplete audit sna
 for row in audit:
     require(catalog.get(row["ID"]) == row["Answer"], f"Review {row['ID']}")
 print(f"Verified {len(files)} packs, {len(aliases)} alias groups and {len(audit)} audit entries.")
+
+# Keep links valid when the project is reorganized.
+
+for page in [root / "README.md", *sorted((root / "docs").glob("*.md"))]:
+    for link in re.findall(r"\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
+        if link.startswith(("https://", "http://", "#")):
+            continue
+        path = page.parent / link.split("#")[0]
+        require(path.exists(), f"Broken link in {page.name} to {link}")
+
+holds = {row["ID"] for row in audit if row["New mixed tests"] == "Hold"}
+source = (root / "Assets/Scripts/Learning/AnswerNames.cs").read_text()
+blocked = source.split("PendingIdentification =", 1)[1].split(";", 1)[0]
+require(holds == set(re.findall(r'"([^"]+)"', blocked)), "Quiz holds differ from source review")
+print("Documentation paths and mixed exam exclusions verified.")

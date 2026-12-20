@@ -6,8 +6,8 @@
   "name": "vetpins-clinic",
   "private": true,
   "scripts": {
-    "test": "python3 scripts/check.py",
-    "package": "npm test && python3 scripts/package.py Hosting && node scripts/bundle.mjs",
+    "test": "python3 web/build/check.py",
+    "package": "npm test && python3 web/build/package.py Hosting && node web/build/bundle.mjs",
     "start": "python3 -m http.server 8798 --bind 127.0.0.1 --directory Hosting/public"
   }
 }

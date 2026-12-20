@@ -32,13 +32,8 @@ __pycache__/
 /Hosting/public/index.html
 /base.html
 /test/*
-!/test/rules.cjs
-!/test/live.mjs
-!/test/browser.mjs
-!/test/run.sh
-!/test/guest.mjs
-!/test/guest.sh
 
 # One-off local setup and migration scripts
 /adapt.py
 /setup.cjs
+/web/tests/site/

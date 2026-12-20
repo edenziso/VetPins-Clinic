@@ -4,9 +4,9 @@ import hashlib
 import re
 from pathlib import Path
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 resources = root / "Assets/Resources"
-packs = root / "rawModels"
+packs = root / "web/models"
 
 
 def rows(name):

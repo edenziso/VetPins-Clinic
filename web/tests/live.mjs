@@ -1,7 +1,7 @@
 import {initializeApp,deleteApp} from 'firebase/app';
 import {initializeAuth,inMemoryPersistence,createUserWithEmailAndPassword,signInWithEmailAndPassword,deleteUser} from 'firebase/auth';
 import {getFirestore,getDoc,doc,runTransaction,serverTimestamp,deleteDoc} from 'firebase/firestore/lite';
-import config from '../firebase-config.json' with {type:'json'};
+import config from '../../firebase-config.json' with {type:'json'};
 import assert from 'node:assert/strict';
 const devices=[0,1,2].map(i=>{const app=initializeApp(config,'device'+i);return {app,auth:initializeAuth(app,{persistence:inMemoryPersistence}),db:getFirestore(app)}});
 let a,b,ref;

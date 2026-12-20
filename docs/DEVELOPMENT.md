@@ -30,13 +30,15 @@ Use Unity **6000.7.0f1** with WebGL Build Support, Python 3.9+, Node.js 22+ and 
 
 ## Repository map
 
+[Trace one question from selection to review](CODE.md). The web directory groups the browser interface, build scripts, model packs and test harnesses.
+
 | Path | Contents |
 | --- | --- |
 | [Assets](../Assets) | Unity scenes, C# scripts, interface artwork and WebGL bridge |
 | [PinTest.cs](../Assets/Scripts/Learning/PinTest.cs) and [AnswerNames.cs](../Assets/Scripts/Learning/AnswerNames.cs) | Pin selection, grading, aliases and targets held for review |
 | [AnswerNames.txt](../Assets/Resources/AnswerNames.txt) | Canonical terms followed by accepted alternatives, separated by pipes |
 | [Coach.cs](../Assets/Scripts/Learning/Coach.cs) | Review scheduling and study recommendations |
-| [rawModels](../rawModels) | Binary model packs indexed by [packs.txt](../Assets/Resources/Anatomy/packs.txt) |
+| [Model packs](../web/models) | Binary model packs indexed by [packs.txt](../Assets/Resources/Anatomy/packs.txt) |
 | [Hosting](../Hosting) | Firebase Hosting configuration, Firestore rules and public credits |
 | [docs](./) | Source attribution, model registers and audit evidence |
 

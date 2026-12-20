@@ -3,7 +3,7 @@ import hashlib,shutil,json,sys
 site=Path(sys.argv[1]);out=site/'public'
 for folder in ('Build','models'):
  (out/folder).mkdir(parents=True,exist_ok=True)
-for p in Path("rawModels").glob("*.bin"):shutil.copyfile(p,out/'models'/p.name)
+for p in Path("web/models").glob("*.bin"):shutil.copyfile(p,out/'models'/p.name)
 page=Path('web/loader.html').read_text()
 for p in Path('../cloud-build/Build').glob('cloud-build.*'):
  token=hashlib.sha256(p.read_bytes()).hexdigest()[:16]

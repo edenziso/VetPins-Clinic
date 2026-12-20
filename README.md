@@ -2,15 +2,15 @@
 
 **A 3D practice lab for veterinary anatomy exams** · Product case study by [@edenziso](https://github.com/edenziso)
 
-[Play in your browser](https://vetpins-clinic-8d73c.web.app/) · [Read the product case study](docs/PRODUCT.md) · [Build locally](docs/DEVELOPMENT.md)
+[Play in your browser](https://vetpins-clinic-8d73c.web.app/) · [Read the product case study](docs/PRODUCT.md) · [Follow one question through the code](docs/CODE.md)
 
 [![VetPins Pin Test showing a pinned anatomical structure alongside four answer choices](docs/images/pin-test.png)](https://vetpins-clinic-8d73c.web.app/)
 
-## The student problem
+## Why I built VetPins
 
 Recognizing a bone in a labeled diagram is different from naming a small landmark on a rotated specimen. After a wrong answer, a student also needs to know what to revisit before the exam.
 
-I designed VetPins around two questions students can answer in one session. **Can I name this structure without a label? What should I practice next?**
+I connected each practice attempt to a review plan so that a missed question gives the student a starting point for the next session.
 
 ## Try it in two minutes
 

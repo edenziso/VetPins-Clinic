@@ -1,7 +1,7 @@
 import {build} from 'esbuild'
 import {existsSync,readFileSync,writeFileSync} from 'node:fs'
 const test=process.argv.includes('--test')
-const path=test?'test/site':'Hosting/public'
+const path=test?'web/tests/site':'Hosting/public'
 // Restore accounts by creating accounts.enabled before rebuilding Unity and packaging.
 if(!existsSync("accounts.enabled")){
  writeFileSync(path+"/index.html",readFileSync("base.html"))

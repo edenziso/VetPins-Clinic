@@ -1,0 +1,44 @@
+# Unity and local editor state
+/Library/
+/Logs/
+/Temp/
+/Obj/
+/UserSettings/
+/Builds/
+/MemoryCaptures/
+/Recordings/
+*.csproj
+*.sln
+*.user
+.vs/
+.idea/
+.vscode/
+.DS_Store
+# Local configuration
+.env*
+*.pem
+*.p12
+*serviceAccount*.json
+*firebase-adminsdk*.json
+/firebase-config.json
+/accounts.enabled
+# Build, deployment and QA output
+node_modules/
+__pycache__/
+*.log
+.firebase/
+/Hosting/public/Build/
+/Hosting/public/models/
+/Hosting/public/index.html
+/base.html
+/test/*
+!/test/rules.cjs
+!/test/live.mjs
+!/test/browser.mjs
+!/test/run.sh
+!/test/guest.mjs
+!/test/guest.sh
+
+# One-off local setup and migration scripts
+/adapt.py
+/setup.cjs

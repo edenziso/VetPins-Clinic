@@ -1,0 +1,25 @@
+ID	Latin	Osteologia page	Region	Source via Vet Atlas	Triangle	Local XYZ	Mesh bundle SHA256	Review
+dog.skeletal.os-coxae.L	Os coxae	2	HINDLIMB	Massey University	5142	-0.035183, 0.427391, -0.206485	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.femur.L	Os femoris	3	HINDLIMB	Massey University	5144	-0.064224, 0.340254, -0.213523	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.tibia.L	Tibia	3	HINDLIMB	Massey University	3770	-0.077991, 0.184163, -0.260344	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.fibula.L	Fibula	3	HINDLIMB	Massey University	3552	-0.077642, 0.182184, -0.271412	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.scapula.L	Scapula	1	FORELIMB	Massey University	6847	-0.044888, 0.408697, 0.168862	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.humerus.L	Humerus	1	FORELIMB	Massey University	2239	-0.067284, 0.300113, 0.192191	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.radius.L	Radius	2	FORELIMB	Massey University	9198	-0.076014, 0.160875, 0.170268	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.ulna.L	Ulna	2	FORELIMB	Massey University	5672	-0.075093, 0.177805, 0.159063	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.atlas	Atlas	1	TRUNK	Massey University	911	-0.018115, 0.577756, 0.230826	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.skull	Cranium	3	SKULL	Massey University	29232	-0.011257, 0.572273, 0.333873	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+dog.skeletal.mandible	Mandibula	5	SKULL	Massey University	640	-0.024791, 0.529724, 0.348277	afe5ced76b11a0725836edc2f407bfa170f898adf9881bf5f28a8c3ddbd7b09e	Source matched, faculty review pending
+horse.skeletal.skull	Cranium	3	SKULL	University of Edinburgh	13186	-0.088938, 1.769038, 1.003574	4dad7a95bb7160e359b65add2fd5b0d14bbd8d0d58de70c1315985347a2bcc40	Source matched, faculty review pending
+horse.skeletal.mandible	Mandibula	5	SKULL	University of Edinburgh	3068	-0.059257, 1.705746, 0.981950	4dad7a95bb7160e359b65add2fd5b0d14bbd8d0d58de70c1315985347a2bcc40	Source matched, faculty review pending
+cow.skeletal.skull	Cranium	3	SKULL	Huis van Hilde	19416	-0.054623, 0.939255, 0.633936	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.mandible	Mandibula	5	SKULL	Huis van Hilde	10100	-0.031276, 0.875663, 0.664552	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.atlas	Atlas	1	TRUNK	Huis van Hilde	799	-0.052211, 0.947428, 0.505656	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.axis	Axis	1	TRUNK	Huis van Hilde	2227	-0.011860, 0.886602, 0.436805	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.scapula.L	Scapula	1	FORELIMB	Huis van Hilde	5569	-0.090559, 0.711263, 0.215128	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.humerus.L	Humerus	1	FORELIMB	Huis van Hilde	638	-0.104644, 0.556099, 0.242417	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.radius.L	Radius	2	FORELIMB	Huis van Hilde	4681	-0.107469, 0.388737, 0.193723	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.ulna.L	Ulna	2	FORELIMB	Huis van Hilde	5690	-0.128468, 0.496176, 0.145608	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.os-coxae.L	Os coxae	2	HINDLIMB	Huis van Hilde	7168	-0.052389, 0.746261, -0.580000	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.femur.L	Os femoris	3	HINDLIMB	Huis van Hilde	3333	-0.106487, 0.608556, -0.495404	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending
+cow.skeletal.tibia.L	Tibia	3	HINDLIMB	Huis van Hilde	1875	-0.119494, 0.395118, -0.495379	68ac7b4f57f180a15beead539ac26fb7484e68edc08b3741a5fcef010399da81	Source matched, faculty review pending

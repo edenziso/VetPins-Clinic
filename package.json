@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "firebase": "^13.5.1"
+  },
+  "name": "vetpins-clinic",
+  "private": true,
+  "scripts": {
+    "test": "python3 scripts/check.py",
+    "package": "npm test && python3 package.py Hosting && node bundle.mjs",
+    "start": "python3 -m http.server 8798 --bind 127.0.0.1 --directory Hosting/public"
+  }
+}

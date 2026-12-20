@@ -1,0 +1,170 @@
+dog.muscular.gluteus-medius.L|A large gluteal muscle over the ilium. It extends the hip.|UMN • Lab 5
+dog.muscular.gluteus-superficialis.L|A superficial muscle of the rump, superficial to the middle gluteal.|UMN • Lab 5
+dog.muscular.gluteus-profundus.L|A deep muscle of the hip, beneath the middle gluteal.|UMN • Lab 5
+dog.muscular.tensor-fasciae-latae.L|At the front of the thigh, this muscle tensions the fascia lata.|UMN • Lab 5
+dog.muscular.biceps-femoris.L|A broad lateral thigh muscle covering the caudal crural abductor.|UMN • Lab 5
+dog.muscular.semitendinosus.L|A caudal thigh muscle that contributes to the common calcaneal tendon.|UMN • Lab 5
+dog.muscular.semimembranosus.L|A caudomedial thigh muscle next to the semitendinosus.|UMN • Lab 5
+dog.muscular.gracilis.L|A thin sheet on the medial thigh. It helps adduct the limb.|UMN • Lab 5
+dog.muscular.sartorius.cranial.L|The cranial part of this medial thigh muscle helps extend the stifle.|UMN • Lab 5
+dog.muscular.sartorius.caudal.L|The caudal part of this medial thigh muscle helps flex the stifle.|UMN • Lab 5
+dog.muscular.quadriceps-femoris.rectus-femoris.L|This quadriceps head crosses both hip and stifle.|UMN • Lab 6
+dog.muscular.quadriceps-femoris.vastus-lateralis.L|The lateral quadriceps head helps extend the stifle.|UMN • Lab 6
+dog.muscular.quadriceps-femoris.vastus-medialis.L|The medial quadriceps head helps extend the stifle.|UMN • Lab 6
+dog.muscular.quadriceps-femoris.vastus-intermedius.L|This deep quadriceps head lies beneath rectus femoris.|UMN • Lab 6
+dog.muscular.iliopsoas.L|A hip flexor that attaches to the lesser trochanter.|UMN • Lab 6
+dog.muscular.pectineus.L|A small muscle of the medial thigh that adducts the limb.|UMN • Lab 6
+dog.muscular.adductor.L|This medial thigh muscle draws the limb toward the midline.|UMN • Lab 6
+dog.muscular.obturator-externus.L|A deep hip rotator on the external side of the obturator foramen.|UMN • Lab 6
+dog.muscular.obturator-internus.L|Its tendon passes through the lesser sciatic notch.|UMN • Lab 6
+dog.muscular.gemelli.L|Paired deep hip rotators beside the internal obturator tendon.|UMN • Lab 6
+dog.muscular.quadratus-femoris.L|A short deep hip muscle between the ischium and femur.|UMN • Lab 6
+dog.muscular.gastrocnemius.lateral.L|The lateral head contributes to the common calcaneal tendon.|UMN • Lab 7
+dog.muscular.gastrocnemius.medial.L|The medial head acts with the lateral head to extend the hock.|UMN • Lab 7
+dog.muscular.flexor-digitorum-superficialis-pelvic.L|Its tendon passes over the calcaneal tuber and continues to the digits.|UMN • Lab 7
+dog.muscular.flexor-digitorum-profundus-pelvic.lateral.L|A caudal leg muscle contributing to the deep digital flexor tendon.|UMN • Lab 7
+dog.muscular.flexor-digitorum-profundus-pelvic.medial.L|A caudal leg muscle contributing to the deep digital flexor tendon.|UMN • Lab 7
+dog.muscular.popliteus.L|This short muscle lies against the caudal proximal tibia.|UMN • Lab 7
+dog.muscular.tibialis-cranialis.L|A cranial leg muscle that flexes the hock.|UMN • Lab 6
+dog.muscular.extensor-digitorum-longus.L|This muscle extends the digits and helps flex the hock.|UMN • Lab 6
+dog.muscular.fibularis-longus.L|A lateral leg muscle that helps flex the hock.|UMN • Lab 6
+dog.muscular.extensor-digitorum-lateralis.L|A lateral leg muscle with a tendon extending toward the lateral digits.|UMN • Lab 6
+dog.visceral.brain.cerebrum|The cerebral hemispheres form the large rostral part of the brain.|Cornell • Brain Atlas
+dog.visceral.brain.cerebellum|The cerebellum lies dorsal to the brainstem and coordinates movement.|Cornell • Brain Atlas
+dog.visceral.brain.brainstem|The brainstem connects the brain with the spinal cord.|Cornell • Brain Atlas
+dog.visceral.heart|The right ventricle pumps blood to the lungs. The left pumps to the body.|UMN • Thorax
+dog.visceral.aorta|The aorta carries blood from the left ventricle to the systemic circulation.|UMN • Thorax
+dog.visceral.venae-cavae|The caval veins return systemic venous blood to the right atrium.|UMN • Thorax
+dog.visceral.pulmonary-trunk|The pulmonary trunk leaves the right ventricle and divides toward the lungs.|UMN • Thorax
+dog.visceral.pulmonary-veins|The pulmonary veins carry oxygenated blood to the left atrium.|UMN • Thorax
+dog.joint.shoulder|The humeral head meets the glenoid cavity of the scapula.|UMN • Lab 3
+dog.joint.elbow|The distal humerus meets the radius and ulna at the elbow.|UMN • Lab 4
+dog.joint.hip|The head of the femur fits into the acetabulum of the pelvis.|UMN • Lab 7
+dog.joint.stifle|The stifle includes femorotibial and femoropatellar articulations.|UMN • Lab 7
+cow.visceral.heart|Fixed bovine heart. The ventricles pump blood into the pulmonary and systemic circuits.|Minnesota VHL
+cow.visceral.rumen|The largest forestomach compartment in adult cattle supports microbial fermentation.|OVC • UAF
+cow.visceral.reticulum|The reticulum helps sort ingesta and move smaller particles toward the omasum.|OVC • UAF
+cow.visceral.omasum|The omasum lies between the reticulum and abomasum. Its leaves provide absorptive area.|OVC • UAF
+cow.visceral.abomasum|The glandular stomach compartment secretes acid and digestive enzymes.|OVC • UAF
+cow.joint.shoulder|The humeral head meets the glenoid cavity of the scapula.|Huis van Hilde
+cow.joint.elbow|The distal humerus meets the radius and ulna at the elbow.|Huis van Hilde
+cow.joint.hip|The head of the femur fits into the acetabulum of the pelvis.|Huis van Hilde
+cow.joint.stifle|The stifle includes femorotibial and femoropatellar articulations.|Huis van Hilde
+horse.visceral.heart|Plastinated horse heart with short portions of the great vessels.|Sarajevo VF
+horse.visceral.large-colon|The equine large colon includes the ventral and dorsal colons joined by the pelvic flexure.|OVC • Guelph
+cat.visceral.brain.cerebrum|Cerebral hemispheres reconstructed from a feline MRI atlas. Boundaries are estimated.|Cornell MRI
+cat.visceral.brain.cerebellum|Caudal brain region involved in movement coordination. MRI-derived boundary.|Cornell MRI
+cat.visceral.brain.brainstem|The brainstem connects the brain to the spinal cord. MRI-derived boundary.|Cornell MRI
+mini.skeletal.C6.Female|Female Yucatan minipig • C6. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.C7.Female|Female Yucatan minipig • C7. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.L5.Female|Female Yucatan minipig • L5. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.L6.Female|Female Yucatan minipig • L6. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.T4.Female|Female Yucatan minipig • T4. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.T5.Female|Female Yucatan minipig • T5. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.C6.Male|Male Yucatan minipig • C6. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.C7.Male|Male Yucatan minipig • C7. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.L5.Male|Male Yucatan minipig • L5. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.L6.Male|Male Yucatan minipig • L6. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.T4.Male|Male Yucatan minipig • T4. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+mini.skeletal.T5.Male|Male Yucatan minipig • T5. Individual laser reconstruction from an adult specimen.|Nordberg et al.
+horse.visceral.orbitofrontal-region|Atlas 50. Labeled volume: 4537 mm³ in this template.|TEBTA
+horse.visceral.frontal-region|Atlas 61, 62. Both sides shown. Labeled volume: 9339 mm³ in this template.|TEBTA
+horse.visceral.retrosplenial-cortex|Atlas 80. Labeled volume: 5692 mm³ in this template.|TEBTA
+horse.visceral.occipital-region|Atlas 111, 112. Both sides shown. Labeled volume: 9559 mm³ in this template.|TEBTA
+horse.visceral.parahippocampal-cortex|Atlas 131, 132. Both sides shown. Labeled volume: 13589 mm³ in this template.|TEBTA
+horse.visceral.postcentral-region|Atlas 161, 162. Both sides shown. Labeled volume: 9816 mm³ in this template.|TEBTA
+horse.visceral.precentral-gyrus|Atlas 191, 192. Both sides shown. Labeled volume: 10458 mm³ in this template.|TEBTA
+horse.visceral.primary-somatosensorial-area|Atlas 201, 202. Both sides shown. Labeled volume: 10451 mm³ in this template.|TEBTA
+horse.visceral.superior-temporal-region|Atlas 221, 222. Both sides shown. Labeled volume: 13020 mm³ in this template.|TEBTA
+horse.visceral.thalamus|Atlas 241, 242. Both sides shown. Labeled volume: 18547 mm³ in this template.|TEBTA
+horse.visceral.olfactory-bulb|Atlas 251, 252. Both sides shown. Labeled volume: 9594 mm³ in this template.|TEBTA
+horse.visceral.cerebellum|Atlas 261, 262. Both sides shown. Labeled volume: 43322 mm³ in this template.|TEBTA
+horse.visceral.amygdala|Atlas 271, 272. Both sides shown. Labeled volume: 2041 mm³ in this template.|TEBTA
+horse.visceral.hippocampus|Atlas 281, 282. Both sides shown. Labeled volume: 6317 mm³ in this template.|TEBTA
+horse.visceral.putamen|Atlas 291, 292. Both sides shown. Labeled volume: 3978 mm³ in this template.|TEBTA
+horse.visceral.caudate|Atlas 311, 312. Both sides shown. Labeled volume: 10201 mm³ in this template.|TEBTA
+horse.visceral.hypothalamic-nuclei|Atlas 351, 352. Both sides shown. Labeled volume: 1497 mm³ in this template.|TEBTA
+horse.visceral.fornix|Atlas 411, 412. Both sides shown. Labeled volume: 1638 mm³ in this template.|TEBTA
+horse.visceral.nucleus-accumbens|Atlas 431, 432. Both sides shown. Labeled volume: 746 mm³ in this template.|TEBTA
+horse.visceral.corpus-callosum|Atlas 441, 442. Both sides shown. Labeled volume: 2743 mm³ in this template.|TEBTA
+horse.visceral.preoptic-hypothalamic-area|Atlas 461, 462. Both sides shown. Labeled volume: 239 mm³ in this template.|TEBTA
+horse.visceral.striatum|Atlas 471, 472. Both sides shown. Labeled volume: 9927 mm³ in this template.|TEBTA
+horse.visceral.arbor-vitae|Atlas 491, 492. Both sides shown. Labeled volume: 21152 mm³ in this template.|TEBTA
+horse.visceral.medulla-oblongata|Atlas 501, 502. Both sides shown. Labeled volume: 17824 mm³ in this template.|TEBTA
+horse.visceral.pons|Atlas 511, 512. Both sides shown. Labeled volume: 4718 mm³ in this template.|TEBTA
+horse.visceral.midbrain|Atlas 521, 522. Both sides shown. Labeled volume: 15423 mm³ in this template.|TEBTA
+horse.visceral.3rd-ventricle|Atlas 530. Labeled volume: 2723 mm³ in this template.|TEBTA
+horse.visceral.lateral-ventricles|Atlas 540. Labeled volume: 8919 mm³ in this template.|TEBTA
+horse.visceral.internal-capsule|Atlas 551, 552. Both sides shown. Labeled volume: 3069 mm³ in this template.|TEBTA
+mini.visceral.GM|Yucatan minipig MRI. Tissue probability at least 50% in the TNL70 template. Estimated boundary.|Virginia Tech
+mini.visceral.WM|Yucatan minipig MRI. Tissue probability at least 50% in the TNL70 template. Estimated boundary.|Virginia Tech
+swine.visceral.pulmonary|Left vagus, pig 1. 3 traced sections, 1.05 mm span. Between sections the surface is interpolated.|SPARC 287
+swine.visceral.laryngeal|Left vagus, pig 1. 7 traced sections, 4.2 mm span. Between sections the surface is interpolated.|SPARC 287
+horse.visceral.cornell-amygdala|Horse brain. Manual segmentation. Atlas volume 893 mm³ in this template.|Cornell
+horse.visceral.cornell-caudate-nuclei|Horse brain. Manual segmentation. Atlas volume 5022 mm³ in this template.|Cornell
+horse.visceral.cornell-corpus-callosum|Horse brain. Manual segmentation. Atlas volume 11862 mm³ in this template.|Cornell
+horse.visceral.cornell-fornix|Horse brain. Manual segmentation. Atlas volume 1799 mm³ in this template.|Cornell
+horse.visceral.cornell-globus-pallidus|Horse brain. Manual segmentation. Atlas volume 305 mm³ in this template.|Cornell
+horse.visceral.cornell-hypothalamus|Horse brain. Manual segmentation. Atlas volume 914 mm³ in this template.|Cornell
+horse.visceral.cornell-left-hippocampus|Horse brain. Manual segmentation. Atlas volume 2839 mm³ in this template.|Cornell
+horse.visceral.cornell-medulla-oblongata|Horse brain. Manual segmentation. Atlas volume 15578 mm³ in this template.|Cornell
+horse.visceral.cornell-mesencephalon|Horse brain. Manual segmentation. Atlas volume 14128 mm³ in this template.|Cornell
+horse.visceral.cornell-olfactory-bulbs|Horse brain. Manual segmentation. Atlas volume 7221 mm³ in this template.|Cornell
+horse.visceral.cornell-optic-pathway|The label includes caudal optic nerves, the chiasm and rostral optic tracts.|Cornell
+horse.visceral.cornell-pineal-gland|Horse brain. Manual segmentation. Atlas volume 97 mm³ in this template.|Cornell
+horse.visceral.cornell-pons|Horse brain. Manual segmentation. Atlas volume 8856 mm³ in this template.|Cornell
+horse.visceral.cornell-right-hippocampus|Horse brain. Manual segmentation. Atlas volume 3003 mm³ in this template.|Cornell
+horse.visceral.cornell-rostral-commissure|Horse brain. Manual segmentation. Atlas volume 141 mm³ in this template.|Cornell
+horse.visceral.cornell-thalamus|Horse brain. Manual segmentation. Atlas volume 16831 mm³ in this template.|Cornell
+piglet.visceral.illinois-caudate|Domestic piglet, 4 weeks old. Atlas volume 442 mm³ in this template.|Illinois
+piglet.visceral.illinois-cerebellum|Domestic piglet, 4 weeks old. Atlas volume 5855 mm³ in this template.|Illinois
+piglet.visceral.illinois-cerebral-aqueduct|Domestic piglet, 4 weeks old. Atlas volume 38 mm³ in this template.|Illinois
+piglet.visceral.illinois-corpus-callosum|Domestic piglet, 4 weeks old. Atlas volume 399 mm³ in this template.|Illinois
+piglet.visceral.illinois-fourth-ventricle|Domestic piglet, 4 weeks old. Atlas volume 51 mm³ in this template.|Illinois
+piglet.visceral.illinois-hypothalamus|Domestic piglet, 4 weeks old. Atlas volume 258 mm³ in this template.|Illinois
+piglet.visceral.illinois-internal-capsule|Domestic piglet, 4 weeks old. Atlas volume 1480 mm³ in this template.|Illinois
+piglet.visceral.illinois-lateral-ventricle|Domestic piglet, 4 weeks old. Atlas volume 520 mm³ in this template.|Illinois
+piglet.visceral.illinois-left-cortex|Domestic piglet, 4 weeks old. Atlas volume 16071 mm³ in this template.|Illinois
+piglet.visceral.illinois-left-hippocampus|Domestic piglet, 4 weeks old. Atlas volume 471 mm³ in this template.|Illinois
+piglet.visceral.illinois-medulla-oblongata|Domestic piglet, 4 weeks old. Atlas volume 1729 mm³ in this template.|Illinois
+piglet.visceral.illinois-midbrain|Domestic piglet, 4 weeks old. Atlas volume 1754 mm³ in this template.|Illinois
+piglet.visceral.illinois-olfactory-bulb|Domestic piglet, 4 weeks old. Atlas volume 2381 mm³ in this template.|Illinois
+piglet.visceral.illinois-pons|Domestic piglet, 4 weeks old. Atlas volume 1109 mm³ in this template.|Illinois
+piglet.visceral.illinois-putamen-and-globus-pallidus|Domestic piglet, 4 weeks old. Atlas volume 376 mm³ in this template.|Illinois
+piglet.visceral.illinois-right-cortex|Domestic piglet, 4 weeks old. Atlas volume 16527 mm³ in this template.|Illinois
+piglet.visceral.illinois-right-hippocampus|Domestic piglet, 4 weeks old. Atlas volume 475 mm³ in this template.|Illinois
+piglet.visceral.illinois-thalamus|Domestic piglet, 4 weeks old. Atlas volume 1423 mm³ in this template.|Illinois
+piglet.visceral.illinois-third-ventricle|Domestic piglet, 4 weeks old. Atlas volume 55 mm³ in this template.|Illinois
+horse.visceral.anterior-cingulate-region|Turone labels 10. 11682 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.angular-region|Turone labels 11, 12. Both sides. 22144 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.anteromedial-cingulate-region|Turone labels 20. 11334 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.anterior-insular-region|Turone labels 21, 22. Both sides. 18566 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.cuneus-precuneus|Turone labels 30. 9996 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.anterior-supramarginal-region|Turone labels 31, 32. Both sides. 18598 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.frontal-anteromedial-region|Turone labels 40. 9950 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.caudoposterior-cingulate-region|Turone labels 41, 42. Both sides. 27625 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.frontal-anterolateral-region|Turone labels 51, 52. Both sides. 18410 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.posterior-cingulate-region|Turone labels 60. 9916 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.posteromedial-cingulate-region|Turone labels 70. 11540 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.inferior-frontal-region|Turone labels 71, 72. Both sides. 17152 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.inferior-temporal-region|Turone labels 81, 82. Both sides. 31943 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.superior-frontal-region|Turone labels 90. 10024 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.medial-insular-region|Turone labels 91, 92. Both sides. 19591 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.middle-frontal-region|Turone labels 101, 102. Both sides. 17452 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.paracentral-lobule|Turone labels 121, 122. Both sides. 18132 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.parietal-operculum-region|Turone labels 141, 142. Both sides. 20182 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.posterior-insular-region|Turone labels 171, 172. Both sides. 35581 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.posterior-supramarginal-region|Turone labels 181, 182. Both sides. 31621 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.secondary-somatosensorial-area|Turone labels 211, 212. Both sides. 19046 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.supraparietal-region|Turone labels 231, 232. Both sides. 18984 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.periaqueductal-grey-substance|Turone labels 321, 322. Both sides. 2796 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.optical-pathways|Turone labels 331, 332. Both sides. 1050 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.lateral-septum|Turone labels 341, 342. Both sides. 114 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.white-matter-bundles|Turone labels 371, 372. Both sides. 247801 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.nucleus-of-vertical-limb-of-diagonal-band|Turone labels 381, 382. Both sides. 671 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.septum|Turone labels 391, 392. Both sides. 1010 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.anterior-commissure|Turone labels 401, 402. Both sides. 75 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.central-canal|Turone labels 451, 452. Both sides. 2765 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.subfornical-organ|Turone labels 481, 482. Both sides. 99 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.stria-terminalis|Turone labels 731, 732. Both sides. 735 labeled voxels in the 0.8 mm MRI atlas.|Turone
+horse.visceral.rhinocele|Turone labels 1011, 1012. Both sides. 226 labeled voxels in the 0.8 mm MRI atlas.|Turone

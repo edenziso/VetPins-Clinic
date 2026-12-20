@@ -1,0 +1,22 @@
+<style>
+#account{font:600 clamp(14px,1.9vh,18px)/1.35 system-ui;color:#183f30;width:min(365px,78vw);max-height:84dvh;padding:24px 28px;border:3px solid #fffdf7;border-radius:28px;background:linear-gradient(145deg,#fff8eb,#fbe6cd);box-shadow:0 4px 0 #c38841,0 16px 70px #06271970}
+#account::backdrop{background:#0b251fac;backdrop-filter:blur(5px)}
+#account h2{color:#fffbec;background:linear-gradient(#406956,#153b2c);border-radius:30px;padding:10px 12px;font-size:1.32em;margin:0 0 .55em;box-shadow:0 2px 4px #5e3b2550}
+#account p{font-weight:500;margin:.6em 0;overflow-wrap:anywhere}
+#account label{display:block;text-align:left;margin:.55em 0}
+#account input,#account button{box-sizing:border-box;width:100%;padding:10px 15px;background:#fffaf1;border:1px solid #c6ac8e;color:#193d31;border-radius:20px;font:inherit;display:block;margin-top:.4em}
+#account button{cursor:pointer;box-shadow:0 2px 2px #4c270e33}
+#account .primary{background:linear-gradient(#549c3e,#29672b);border-color:#ecf6ca;color:white}
+#account button:disabled{opacity:.6}
+#account .link{border:none;background:none;box-shadow:none;font-size:.88em}
+#account output{display:block;font-size:.9em;color:#8a3622}
+#cloudState{position:fixed;bottom:4px;right:6px;background:#163b30ed;color:#fff9df;padding:3px 10px;border-radius:14px;font-size:12px;pointer-events:none}
+</style>
+<dialog id="account" aria-labelledby="accountTitle"><h2 id="accountTitle">My account</h2><section></section><output aria-live="polite"></output></dialog>
+<span id="cloudState" role="status" hidden></span>
+<script type="module">
+window.vetAccount=async snapshot=>{
+ try{await (await import('./SYNC_FILE')).open(snapshot)}
+ catch{window.clinicGame.SendMessage('VetPins','OpenProfile','guest');alert('Sign-in unavailable. Continuing as a guest on this browser.')}
+}
+</script>

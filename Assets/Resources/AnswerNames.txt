@@ -1,0 +1,81 @@
+Os femoris|femur|thigh bone
+Os coxae|hip bone|coxal bone
+Cranium|skull
+Mandibula|mandible|lower jaw
+Scapula|shoulder blade
+Atlas|C1|first cervical vertebra|vertebra cervicalis 1
+Axis|C2|second cervical vertebra|vertebra cervicalis 2
+Cor|heart
+Truncus encephali|brainstem|brain stem
+Colon ascendens|ascending colon|large colon
+Venae cavae|vv. cavae|caval veins
+Venae pulmonales|vv. pulmonales|pulmonary veins
+Truncus pulmonalis et aa. pulmonales|truncus pulmonalis et arteriae pulmonales|pulmonary trunk and pulmonary arteries
+Vertebra cervicalis 6|C6|sixth cervical vertebra|6th cervical vertebra
+Vertebra cervicalis 7|C7|seventh cervical vertebra|7th cervical vertebra
+Vertebra thoracica 4|T4|fourth thoracic vertebra|4th thoracic vertebra
+Vertebra thoracica 5|T5|fifth thoracic vertebra|5th thoracic vertebra
+Vertebra lumbalis 5|L5|fifth lumbar vertebra|5th lumbar vertebra
+Vertebra lumbalis 6|L6|sixth lumbar vertebra|6th lumbar vertebra
+M. gluteus medius|middle gluteal|middle gluteal muscle|GMed
+M. gluteus superficialis|superficial gluteal|superficial gluteal muscle|GSup
+M. gluteus profundus|deep gluteal|deep gluteal muscle
+M. tensor fasciae latae|TFL
+M. semitendinosus|ST
+M. semimembranosus|SM
+M. gracilis|Gra
+M. sartorius (cranial part)|cranial part of sartorius|sartorius cranialis|sartorius pars cranialis
+M. sartorius (caudal part)|caudal part of sartorius|sartorius caudalis|sartorius pars caudalis
+M. rectus femoris|RF
+M. vastus medialis|VM
+M. pectineus|Pect
+M. obturatorius externus|obturator externus|external obturator|ObtExt
+M. obturatorius internus|obturator internus|internal obturator|ObtInt
+M. quadratus femoris|QF
+M. gastrocnemius (lateral head)|lateral head of gastrocnemius|gastrocnemius lateralis|gastrocnemius caput laterale|GasL
+M. gastrocnemius (medial head)|medial head of gastrocnemius|gastrocnemius medialis|gastrocnemius caput mediale|GasM
+M. flexor digitorum superficialis|superficial digital flexor|FDS
+M. flexor digitorum profundus (medial)|medial digital flexor|flexor digitorum medialis
+M. flexor digitorum profundus (lateral)|lateral digital flexor|flexor digitorum lateralis
+M. tibialis cranialis|cranial tibial muscle|cranial tibial|TibCran
+M. extensor digitorum longus|long digital extensor|ExtDigLong
+M. extensor digitorum lateralis|lateral digital extensor|ExtDigLat
+M. fibularis longus|peroneus longus|PerLong
+Art. coxae|hip joint|coxofemoral joint
+Art. humeri|shoulder joint|scapulohumeral joint
+Art. cubiti|elbow joint
+Art. genus|stifle joint|stifle
+Caput ossis femoris|femoral head|head of femur|head of the femur|caput femoris
+Collum ossis femoris|femoral neck|neck of femur|neck of the femur|collum femoris
+Spina scapulae|scapular spine|spine of scapula|spine of the scapula
+Fossa supraspinata|supraspinous fossa
+Fossa infraspinata|infraspinous fossa
+Fossa subscapularis|subscapular fossa
+Collum scapulae|neck of scapula|neck of the scapula|scapular neck
+Trochanter major|greater trochanter
+Tuber ischiadicum|ischiatic tuberosity|ischial tuberosity
+Ala ossis ilii|wing of ilium|wing of the ilium
+Arcus dorsalis|dorsal arch
+Arcus ventralis|ventral arch
+Arcus zygomaticus|zygomatic arch
+Processus coronoideus|coronoid process
+Processus condylaris|condylar process
+Fossa masseterica|masseteric fossa
+Angulus mandibulae|angle of mandible|angle of the mandible|mandibular angle
+Ramus mandibulae|mandibular ramus|ramus of mandible|ramus of the mandible
+Caput humeri|humeral head|head of humerus|head of the humerus
+Caput radii|radial head|head of radius|head of the radius
+Caput fibulae|fibular head|head of fibula|head of the fibula
+Condylus humeri|humeral condyle|condyle of humerus|condyle of the humerus
+Midbrain|mesencephalon
+Mesencephalon|midbrain
+Third ventricle|3rd ventricle
+3rd ventricle|third ventricle
+Corpus fibulae|body of fibula|body of the fibula|shaft of fibula|shaft of the fibula
+Corpus humeri|body of humerus|body of the humerus|shaft of humerus|shaft of the humerus
+Corpus mandibulae|body of mandible|body of the mandible
+Corpus maxillae|body of maxilla|body of the maxilla
+Corpus ossis femoris|body of femur|body of the femur|shaft of femur|shaft of the femur
+Corpus radii|body of radius|body of the radius|shaft of radius|shaft of the radius
+Corpus tibiae|body of tibia|body of the tibia|shaft of tibia|shaft of the tibia
+Corpus ulnae|body of ulna|body of the ulna|shaft of ulna|shaft of the ulna

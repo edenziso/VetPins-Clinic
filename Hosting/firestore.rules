@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /studentProgress/{uid} {
+      function owner() {return request.auth != null && request.auth.uid == uid;}
+      function valid() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['payload','revision','updatedAt','writeId'])
+          && d.payload is string && d.payload.size() > 0 && d.payload.size() < 240000
+          && d.revision is int && d.updatedAt == request.time
+          && d.writeId is string && d.writeId.size() == 36;
+      }
+      allow get: if owner();
+      allow create: if owner() && valid() && request.resource.data.revision == 1;
+      allow update: if owner() && valid() && request.resource.data.revision == resource.data.revision + 1;
+      allow delete: if owner();
+    }
+  }
+}

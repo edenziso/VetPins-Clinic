@@ -1,0 +1,584 @@
+Corpus vertebrae|COLUMNA VERTEBRALIS|TRUNK|1
+Extremitas cranialis [=Caput vertebrae]|COLUMNA VERTEBRALIS|TRUNK|1
+Extremitas caudalis [=Fossa vertebrae]|COLUMNA VERTEBRALIS|TRUNK|1
+Crista ventralis|COLUMNA VERTEBRALIS|TRUNK|1
+Arcus vertebrae|COLUMNA VERTEBRALIS|TRUNK|1
+Pediculus arcus vertebrae|COLUMNA VERTEBRALIS|TRUNK|1
+Lamina arcus vertebrae|COLUMNA VERTEBRALIS|TRUNK|1
+Foramen vertebrale|COLUMNA VERTEBRALIS|TRUNK|1
+Canalis vertebralis|COLUMNA VERTEBRALIS|TRUNK|1
+Spatium interarcuale|COLUMNA VERTEBRALIS|TRUNK|1
+Foramen intervertebrale|COLUMNA VERTEBRALIS|TRUNK|1
+Incisura vertebralis cranialis|COLUMNA VERTEBRALIS|TRUNK|1
+Incisura vertebralis caudalis|COLUMNA VERTEBRALIS|TRUNK|1
+Processus spinosus|COLUMNA VERTEBRALIS|TRUNK|1
+Processus accessorius|COLUMNA VERTEBRALIS|TRUNK|1
+Processus mamillaris|COLUMNA VERTEBRALIS|TRUNK|1
+Tuberculum ventrale|Vertebrae cervicales|TRUNK|1
+Lamina ventralis|Vertebrae cervicales|TRUNK|1
+Foramen transversarium|Vertebrae cervicales|TRUNK|1
+Massa lateralis|Atlas|TRUNK|1
+Foramen alare (eq, bo, su)|Atlas|TRUNK|1
+Incisura alaris (ca)|Atlas|TRUNK|1
+Fossa atlantis|Atlas|TRUNK|1
+Fovea articularis cranialis|Atlas|TRUNK|1
+Fovea articularis caudalis|Atlas|TRUNK|1
+Arcus ventralis|Atlas|TRUNK|1
+Fovea dentis|Atlas|TRUNK|1
+Arcus dorsalis|Atlas|TRUNK|1
+Incisura vertebralis cran. (ca)|Axis|TRUNK|1
+Foramen vertebrale lat. (eq, bo, su)|Axis|TRUNK|1
+Fovea costalis cranialis|Vertebrae thoracicae|TRUNK|1
+Fovea costalis processus transversi|Vertebrae thoracicae|TRUNK|1
+Vertebra anticlinalis|Vertebrae thoracicae|TRUNK|1
+Basis ossis sacri|Os sacrum|TRUNK|1
+Promontorium|Os sacrum|TRUNK|1
+Ala sacralis|Os sacrum|TRUNK|1
+Tuberositas sacralis|Os sacrum|TRUNK|1
+Facies dorsalis|Os sacrum|TRUNK|1
+Crista sacralis mediana (bo)|Os sacrum|TRUNK|1
+Crista sacralis intermedia (bo)|Os sacrum|TRUNK|1
+Foramina sacralia dorsalia|Os sacrum|TRUNK|1
+Crista sacralis lateralis|Os sacrum|TRUNK|1
+Facies pelvina|Os sacrum|TRUNK|1
+Foramina sacralia ventralia|Os sacrum|TRUNK|1
+Lineae transversae|Os sacrum|TRUNK|1
+Apex ossis sacri|Os sacrum|TRUNK|1
+Canalis sacralis|Os sacrum|TRUNK|1
+Foramina intervertebralia|Os sacrum|TRUNK|1
+Processus hemalis|Vertebrae caudales [=coccygeae]|TRUNK|1
+Arcus hemalis|Vertebrae caudales [=coccygeae]|TRUNK|1
+Costae verae [=sternales]|Costae|TRUNK|1
+Costae spuriae [=asternales]|Costae|TRUNK|1
+Costae fluctuantes|Costae|TRUNK|1
+Cartilago costalis|Costae|TRUNK|1
+Os costale|Costae|TRUNK|1
+Caput costae|Costae|TRUNK|1
+Facies articularis capitis costae cranialis et caudalis|Costae|TRUNK|1
+Crista capitis costae|Costae|TRUNK|1
+Collum costae|Costae|TRUNK|1
+Corpus costae|Costae|TRUNK|1
+Tuberculum costae|Costae|TRUNK|1
+Facies articularis tuberculi costae|Costae|TRUNK|1
+Angulus costae|Costae|TRUNK|1
+Tuberculum m. scaleni ventralis|Costae|TRUNK|1
+Tuberositas m. longissimi|Costae|TRUNK|1
+Tuberositas m. iliocostalis|Costae|TRUNK|1
+Sulcus costae|Costae|TRUNK|1
+Sulcus muscularis|Costae|TRUNK|1
+Genu costae|Costae|TRUNK|1
+Manubrium sterni|Sternum|TRUNK|1
+Corpus sterni|Sternum|TRUNK|1
+Crista sterni|Sternum|TRUNK|1
+Sternebrae|Sternum|TRUNK|1
+Processus xiphoideus|Sternum|TRUNK|1
+Cartilago xiphoidea|Sternum|TRUNK|1
+Incisurae costales|Sternum|TRUNK|1
+Apertura thoracis cranialis|Cavum thoracis|TRUNK|1
+Apertura thoracis caudalis|Cavum thoracis|TRUNK|1
+Arcus costalis|Cavum thoracis|TRUNK|1
+Spatium intercostale|Cavum thoracis|TRUNK|1
+Facies costalis [medialis]|Scapula|FORELIMB|1
+Facies serrata|Scapula|FORELIMB|1
+Fossa subscapularis|Scapula|FORELIMB|1
+Facies lateralis|Scapula|FORELIMB|1
+Spina scapulae|Scapula|FORELIMB|1
+Tuber spinae scapulae (su, eq)|Scapula|FORELIMB|1
+Fossa supraspinata|Scapula|FORELIMB|1
+Fossa infraspinata|Scapula|FORELIMB|1
+Acromion (ca, bo)|Scapula|FORELIMB|1
+Processus hamatus (ca)|Scapula|FORELIMB|1
+Processus suprahamatus (fe)|Scapula|FORELIMB|1
+Margo dorsalis|Scapula|FORELIMB|1
+Margo caudalis|Scapula|FORELIMB|1
+Margo cranialis|Scapula|FORELIMB|1
+Incisura scapulae|Scapula|FORELIMB|1
+Angulus caudalis|Scapula|FORELIMB|1
+Angulus ventralis|Scapula|FORELIMB|1
+Angulus cranialis|Scapula|FORELIMB|1
+Cavitas glenoidalis|Scapula|FORELIMB|1
+Incisura glenoidalis (eq)|Scapula|FORELIMB|1
+Collum scapulae|Scapula|FORELIMB|1
+Tuberculum infraglenoidale (ca)|Scapula|FORELIMB|1
+Tuberculum supraglenoidale|Scapula|FORELIMB|1
+Cartilago scapulae|Scapula|FORELIMB|1
+Caput humeri|Humerus|FORELIMB|1
+Collum humeri|Humerus|FORELIMB|1
+Tuberculum majus|Humerus|FORELIMB|1
+Crista tuberculi majoris|Humerus|FORELIMB|1
+Tuberculum minus|Humerus|FORELIMB|1
+Crista tuberculi minoris|Humerus|FORELIMB|1
+Sulcus intertubercularis|Humerus|FORELIMB|1
+Tuberculum intermedium (eq)|Humerus|FORELIMB|1
+Facies m. infraspinati|Humerus|FORELIMB|1
+Tuberositas teres minor|Humerus|FORELIMB|1
+Linea m. tricipitis|Humerus|FORELIMB|1
+Corpus humeri|Humerus|FORELIMB|1
+Crista humeri|Humerus|FORELIMB|1
+Tuberositas deltoidea|Humerus|FORELIMB|1
+Sulcus m. brachialis|Humerus|FORELIMB|1
+Tuberositas teres major|Humerus|FORELIMB|1
+Crista epicondyli lateralis [=Crista supracondylaris lateralis]|Humerus|FORELIMB|1
+Condylus humeri|Humerus|FORELIMB|1
+Trochlea humeri|Humerus|FORELIMB|1
+Fossa olecrani|Humerus|FORELIMB|1
+Fossa radialis|Humerus|FORELIMB|1
+Foramen supratrochleare (ca)|Humerus|FORELIMB|1
+Foramen supracondylare (fe)|Humerus|FORELIMB|1
+Caput radii|Radius|FORELIMB|2
+Fovea capitis radii|Radius|FORELIMB|2
+Circumferentia articularis radii|Radius|FORELIMB|2
+Collum radii|Radius|FORELIMB|2
+Tuberositas radii|Radius|FORELIMB|2
+Corpus radii|Radius|FORELIMB|2
+Crista transversa|Radius|FORELIMB|2
+Trochlea radii|Radius|FORELIMB|2
+Processus styloideus medialis (eq)|Radius|FORELIMB|2
+Processus styloideus lateralis (eq)|Radius|FORELIMB|2
+Incisura ulnaris (ca, su)|Radius|FORELIMB|2
+Fossa lunata|Radius|FORELIMB|2
+Sulcus tendinis…|Radius|FORELIMB|2
+Olecranon|Ulna|FORELIMB|2
+Tuber olecrani|Ulna|FORELIMB|2
+Processus anconeus|Ulna|FORELIMB|2
+Processus coronoideus medialis|Ulna|FORELIMB|2
+Processus coronoideus lateralis|Ulna|FORELIMB|2
+Incisura trochlearis|Ulna|FORELIMB|2
+Incisura radialis|Ulna|FORELIMB|2
+Corpus ulnae|Ulna|FORELIMB|2
+Caput ulnae (Ø eq)|Ulna|FORELIMB|2
+Circumferentia articularis ulnae (ca, su)|Ulna|FORELIMB|2
+Spatium interosseum antebrachii (ca, su)|Ulna|FORELIMB|2
+Spatium interosseum antebrachii proximale (eq, bo)|Ulna|FORELIMB|2
+Spatium interosseum antebrachii distale (bo)|Ulna|FORELIMB|2
+Os carpi radiale [Os scaphoideum]|Ossa carpi|FORELIMB|2
+Os carpi intermedium [Os lunatum]|Ossa carpi|FORELIMB|2
+Os carpi ulnare [Os triquetrum]|Ossa carpi|FORELIMB|2
+Os carpi accessorium [Os pisiforme]|Ossa carpi|FORELIMB|2
+Os carpale I [Os trapezium]|Ossa carpi|FORELIMB|2
+Os carpale II [Os trapezoideum]|Ossa carpi|FORELIMB|2
+Os carpale III [Os capitatum]|Ossa carpi|FORELIMB|2
+Os carpale IV [Os hamatum]|Ossa carpi|FORELIMB|2
+Os carpi intermedioradiale (ca) [Os scapholunatum]|Ossa carpi|FORELIMB|2
+Os carpale II et III (bo) [Os trapezoideocapitatum]|Ossa carpi|FORELIMB|2
+Tuberositas ossis metacarpalis III|Ossa metacarpalia I-V|FORELIMB|2
+Os metacarpale III et IV (bo)|Ossa metacarpalia I-V|FORELIMB|2
+Sulcus longitudinalis palmaris|Ossa metacarpalia I-V|FORELIMB|2
+Phalanx proximalis [Os compedale]|Ossa digitorum manus|FORELIMB|2
+Basis phalangis proximalis|Ossa digitorum manus|FORELIMB|2
+Corpus phalangis proximalis|Ossa digitorum manus|FORELIMB|2
+Trigonum phalangis proximalis|Ossa digitorum manus|FORELIMB|2
+Caput phalangis proximalis|Ossa digitorum manus|FORELIMB|2
+Phalanx media [Os coronale]|Ossa digitorum manus|FORELIMB|2
+Basis phalangis mediae|Ossa digitorum manus|FORELIMB|2
+Tuberositas flexoria (eq, bo)|Ossa digitorum manus|FORELIMB|2
+Corpus phalangis mediae|Ossa digitorum manus|FORELIMB|2
+Caput phalangis mediae|Ossa digitorum manus|FORELIMB|2
+Phalanx distalis [Os unguiculare, Os ungulare]|Ossa digitorum manus|FORELIMB|2
+Facies articularis sesamoidea|Ossa digitorum manus|FORELIMB|2
+Facies parietalis|Ossa digitorum manus|FORELIMB|2
+Pars medialis|Ossa digitorum manus|FORELIMB|2
+Sulcus parietalis medialis (eq)|Ossa digitorum manus|FORELIMB|2
+Processus palmaris medialis (eq)|Ossa digitorum manus|FORELIMB|2
+Foramen processus palmaris medialis (eq)|Ossa digitorum manus|FORELIMB|2
+Incisura processus palmaris medialis (eq)|Ossa digitorum manus|FORELIMB|2
+Sulcus parietalis lateralis (eq)|Ossa digitorum manus|FORELIMB|2
+Processus palmaris lateralis (eq)|Ossa digitorum manus|FORELIMB|2
+Foramen processus palmaris (eq) lateralis|Ossa digitorum manus|FORELIMB|2
+Incisura processus palmaris lateralis (eq)|Ossa digitorum manus|FORELIMB|2
+Processus unguicularis (ca)|Ossa digitorum manus|FORELIMB|2
+Facies solearis|Ossa digitorum manus|FORELIMB|2
+Facies flexoria (eq, su)|Ossa digitorum manus|FORELIMB|2
+Tuberculum flexorium (ca, bo)|Ossa digitorum manus|FORELIMB|2
+Linea semilunaris (eq)|Ossa digitorum manus|FORELIMB|2
+Planum cutaneum (eq, bo, su)|Ossa digitorum manus|FORELIMB|2
+Sulcus solearis medialis (eq)|Ossa digitorum manus|FORELIMB|2
+Sulcus solearis lateralis (eq)|Ossa digitorum manus|FORELIMB|2
+Foramen soleare axiale (ca)|Ossa digitorum manus|FORELIMB|2
+Foramen soleare abaxiale (ca)|Ossa digitorum manus|FORELIMB|2
+Foramen soleare mediale (eq)|Ossa digitorum manus|FORELIMB|2
+Foramen soleare laterale (eq)|Ossa digitorum manus|FORELIMB|2
+Canalis solearis (eq)|Ossa digitorum manus|FORELIMB|2
+Margo coronalis|Ossa digitorum manus|FORELIMB|2
+Margo solearis|Ossa digitorum manus|FORELIMB|2
+Crena marginis solearis (eq)|Ossa digitorum manus|FORELIMB|2
+Cartilago ungularis medialis (eq)|Ossa digitorum manus|FORELIMB|2
+Cartilago ungularis lateralis (eq)|Ossa digitorum manus|FORELIMB|2
+Ossa sesamoidea proximalia|Ossa digitorum manus|FORELIMB|2
+Os sesamoideum distale|Ossa digitorum manus|FORELIMB|2
+Acetabulum|Os coxae|HINDLIMB|2
+Margo acetabuli|Os coxae|HINDLIMB|2
+Fossa acetabuli|Os coxae|HINDLIMB|2
+Incisura acetabuli|Os coxae|HINDLIMB|2
+Facies lunata|Os coxae|HINDLIMB|2
+Pars major (bo)|Os coxae|HINDLIMB|2
+Pars minor (bo)|Os coxae|HINDLIMB|2
+Spina ischiadica|Os coxae|HINDLIMB|2
+Foramen obturatum|Os coxae|HINDLIMB|2
+Symphysis pelvis|Os coxae|HINDLIMB|2
+Corpus ossis ilii|Os ilium|HINDLIMB|2
+Area lateralis m. recti femoris|Os ilium|HINDLIMB|2
+Area medialis m. recti femoris|Os ilium|HINDLIMB|2
+Spina iliaca ventralis caudalis (ca)|Os ilium|HINDLIMB|2
+Ala ossis ilii|Os ilium|HINDLIMB|2
+Crista iliaca|Os ilium|HINDLIMB|2
+Tuber coxae|Os ilium|HINDLIMB|2
+Spina iliaca ventralis cranialis (ca)|Os ilium|HINDLIMB|2
+Spina alaris (ca)|Os ilium|HINDLIMB|2
+Tuber sacrale|Os ilium|HINDLIMB|2
+Spina iliaca dorsalis cranialis (ca)|Os ilium|HINDLIMB|2
+Spina iliaca dorsalis caudalis (ca)|Os ilium|HINDLIMB|2
+Facies glutea|Os ilium|HINDLIMB|2
+Linea glutea|Os ilium|HINDLIMB|2
+Facies sacropelvina|Os ilium|HINDLIMB|2
+Facies iliaca|Os ilium|HINDLIMB|2
+Tuberositas iliaca|Os ilium|HINDLIMB|2
+Linea arcuata|Os ilium|HINDLIMB|2
+Tuberculum m. psoas minoris (Ø ca)|Os ilium|HINDLIMB|2
+Incisura ischiadica major|Os ilium|HINDLIMB|2
+Corpus ossis ischii|Os ischii|HINDLIMB|2
+Tabula ossis ischii|Os ischii|HINDLIMB|2
+Ramus ossis ischii|Os ischii|HINDLIMB|2
+Tuber ischiadicum|Os ischii|HINDLIMB|2
+Incisura ischiadica minor|Os ischii|HINDLIMB|2
+Corpus ossis pubis|Os pubis|HINDLIMB|2
+Ramus cranialis ossis pubis|Os pubis|HINDLIMB|2
+Ramus caudalis ossis pubis|Os pubis|HINDLIMB|2
+Pecten ossis pubis|Os pubis|HINDLIMB|2
+Eminentia iliopubica|Os pubis|HINDLIMB|2
+Tuberculum pubicum dorsale|Os pubis|HINDLIMB|2
+Tuberculum pubicum ventrale|Os pubis|HINDLIMB|2
+Sulcus obturatorius|Os pubis|HINDLIMB|2
+Sulcus ligamenti accessorii ossis femoris (eq)|Os pubis|HINDLIMB|2
+Arcus ischiadicus|Pelvis|HINDLIMB|2
+Crista symphysialis (bo)|Pelvis|HINDLIMB|2
+Linea terminalis|Pelvis|HINDLIMB|2
+Apertura pelvis cranialis|Pelvis|HINDLIMB|2
+Apertura pelvis caudalis|Pelvis|HINDLIMB|2
+Axis pelvis|Pelvis|HINDLIMB|2
+Solum pelvis|Pelvis|HINDLIMB|3
+Diameter conjugata [= Conjugata vera]|Pelvis|HINDLIMB|3
+Diameter transversa|Pelvis|HINDLIMB|3
+Diameter verticalis|Pelvis|HINDLIMB|3
+Conjugata diagonalis|Pelvis|HINDLIMB|3
+Inclinatio pelvis|Pelvis|HINDLIMB|3
+Caput ossis femoris|Os femoris [Femur]|HINDLIMB|3
+Fovea capitis|Os femoris [Femur]|HINDLIMB|3
+Collum ossis femoris|Os femoris [Femur]|HINDLIMB|3
+Trochanter major|Os femoris [Femur]|HINDLIMB|3
+Incisura trochanterica (eq)|Os femoris [Femur]|HINDLIMB|3
+Fossa trochanterica|Os femoris [Femur]|HINDLIMB|3
+Trochanter minor|Os femoris [Femur]|HINDLIMB|3
+Crista intertrochanterica|Os femoris [Femur]|HINDLIMB|3
+Corpus ossis femoris|Os femoris [Femur]|HINDLIMB|3
+Trochanter tertius (eq)|Os femoris [Femur]|HINDLIMB|3
+Tuberositas glutea (ca)|Os femoris [Femur]|HINDLIMB|3
+Facies aspera|Os femoris [Femur]|HINDLIMB|3
+Labium laterale|Os femoris [Femur]|HINDLIMB|3
+Labium mediale|Os femoris [Femur]|HINDLIMB|3
+Tuberositas m. bicipitis (eq)|Os femoris [Femur]|HINDLIMB|3
+Fossa supracondylaris|Os femoris [Femur]|HINDLIMB|3
+Tuberositas supracondylaris medialis et lateralis|Os femoris [Femur]|HINDLIMB|3
+Facies poplitea|Os femoris [Femur]|HINDLIMB|3
+Facies articularis sesamoidea medialis (ca)|Os femoris [Femur]|HINDLIMB|3
+Facies articularis sesamoidea lateralis (ca)|Os femoris [Femur]|HINDLIMB|3
+Fossa extensoria|Os femoris [Femur]|HINDLIMB|3
+Fossa m. poplitei|Os femoris [Femur]|HINDLIMB|3
+Fossa intercondylaris|Os femoris [Femur]|HINDLIMB|3
+Trochlea ossis femoris|Os femoris [Femur]|HINDLIMB|3
+Tuberculum trochleae ossis femoris (eq)|Os femoris [Femur]|HINDLIMB|3
+Basis patellae|Patella|HINDLIMB|3
+Apex patellae|Patella|HINDLIMB|3
+Facies cranialis|Patella|HINDLIMB|3
+Processus cartilagineus (eq, bo)|Patella|HINDLIMB|3
+Angulus medialis et lateralis|Patella|HINDLIMB|3
+Facies articularis fibularis (Ø bo)|Tibia|HINDLIMB|3
+Incisura poplitea|Tibia|HINDLIMB|3
+Area intercondylaris cranialis medialis / lateralis|Tibia|HINDLIMB|3
+Area intercondylaris centralis|Tibia|HINDLIMB|3
+Area intercondylaris caudalis|Tibia|HINDLIMB|3
+Eminentia intercondylaris|Tibia|HINDLIMB|3
+Tuberculum intercondylare mediale et laterale|Tibia|HINDLIMB|3
+Sulcus extensorius|Tibia|HINDLIMB|3
+Processus fibularis (bo)|Tibia|HINDLIMB|3
+Spatium interosseum cruris (Ø bo)|Tibia|HINDLIMB|3
+Crista tibiae|Tibia|HINDLIMB|3
+Corpus tibiae|Tibia|HINDLIMB|3
+Tuberositas tibiae|Tibia|HINDLIMB|3
+Sulcus tuberositatis tibiae (eq, su)|Tibia|HINDLIMB|3
+Linea m. poplitei|Tibia|HINDLIMB|3
+Cochlea tibiae|Tibia|HINDLIMB|3
+Malleolus medialis|Tibia|HINDLIMB|3
+Incisura fibularis (Ø eq)|Tibia|HINDLIMB|3
+Caput fibulae|Fibula (Ø bo)|HINDLIMB|3
+Facies articularis capitis fibulae|Fibula (Ø bo)|HINDLIMB|3
+Corpus fibulae|Fibula (Ø bo)|HINDLIMB|3
+Sulcus tendinis m. peroneus longi (ca)|Fibula (Ø bo)|HINDLIMB|3
+Sulcus tendinum mm. extensoris digit. lat. et peroneus brevis (ca)|Fibula (Ø bo)|HINDLIMB|3
+Os malleolare (bo)|Fibula (Ø bo)|HINDLIMB|3
+Caput tali (ca)|Ossa tarsi|HINDLIMB|3
+Collum tali (ca)|Ossa tarsi|HINDLIMB|3
+Corpus tali|Ossa tarsi|HINDLIMB|3
+Trochlea tali (eq, ca)|Ossa tarsi|HINDLIMB|3
+Trochlea tali proximalis (bo, su)|Ossa tarsi|HINDLIMB|3
+Trochlea tali distalis (bo, su)|Ossa tarsi|HINDLIMB|3
+Facies articulares calcaneae|Ossa tarsi|HINDLIMB|3
+Facies art. navicularis (eq, ca)|Ossa tarsi|HINDLIMB|3
+Sulcus tali (eq, ca)|Ossa tarsi|HINDLIMB|3
+Tuberculum tali (eq)|Ossa tarsi|HINDLIMB|3
+Calcaneus|Ossa tarsi|HINDLIMB|3
+Tuber calcanei|Ossa tarsi|HINDLIMB|3
+Sustentaculum tali|Ossa tarsi|HINDLIMB|3
+Sulcus tendinis m. flexoris digit. lateralis|Ossa tarsi|HINDLIMB|3
+Sulcus calcanei (eq, ca)|Ossa tarsi|HINDLIMB|3
+Sinus tarsi|Ossa tarsi|HINDLIMB|3
+Facies articularis talares|Ossa tarsi|HINDLIMB|3
+Facies articularis cuboidea|Ossa tarsi|HINDLIMB|3
+Facies articularis malleolaris|Ossa tarsi|HINDLIMB|3
+Os tarsi centrale [Os naviculare]|Ossa tarsi|HINDLIMB|3
+Os tarsale I [Os cuneiforme mediale]|Ossa tarsi|HINDLIMB|3
+Os tarsale II [Os cuneiforme intermedium]|Ossa tarsi|HINDLIMB|3
+Os tarsale III [Os cuneiforme laterale]|Ossa tarsi|HINDLIMB|3
+Os tarsale IV [Os cuboideum]|Ossa tarsi|HINDLIMB|3
+Os tarsale I et II (eq) [Os cuneiforme mediointermedium]|Ossa tarsi|HINDLIMB|3
+Os tarsale II et III (bo) [Os cuneiforme intermediolaterale]|Ossa tarsi|HINDLIMB|3
+Os centroquartale (bo) [Os naviculocuboideum]|Ossa tarsi|HINDLIMB|3
+Canalis tarsi|Ossa tarsi|HINDLIMB|3
+Os metatarsale III et IV (bo)|Ossa metatarsalia I-V|HINDLIMB|3
+Sulcus longitudinalis plantaris|Ossa metatarsalia I-V|HINDLIMB|3
+Canalis metatarsi proximalis|Ossa metatarsalia I-V|HINDLIMB|3
+Canalis metatarsi distalis|Ossa metatarsalia I-V|HINDLIMB|3
+Cavum cranii|CRANIUM|SKULL|3
+Lamina externa|CRANIUM|SKULL|3
+Lamina interna|CRANIUM|SKULL|3
+Tentorium cerebelli osseum (eq, ca)|CRANIUM|SKULL|3
+Eminentia cruciformis (bo, su)|CRANIUM|SKULL|3
+Meatus temporalis|CRANIUM|SKULL|3
+Foveolae granulares|CRANIUM|SKULL|3
+Impressiones digitatae|CRANIUM|SKULL|3
+Calvaria|CRANIUM|SKULL|3
+Fossa temporalis|CRANIUM|SKULL|3
+Arcus zygomaticus|CRANIUM|SKULL|3
+Basis cranii externa|CRANIUM|SKULL|3
+Foramen jugulare|CRANIUM|SKULL|3
+Fissura petrooccipitalis (eq, bo, su)|CRANIUM|SKULL|3
+Foramen lacerum (eq, su)|CRANIUM|SKULL|3
+Basis cranii interna|CRANIUM|SKULL|3
+Fossa cranii rostralis|CRANIUM|SKULL|3
+Fossae ethmoidales|CRANIUM|SKULL|3
+Fossa cranii media|CRANIUM|SKULL|3
+Crista sphenooccipitalis|CRANIUM|SKULL|3
+Fossa pterygopalatina|FACIES|SKULL|3
+Foramen palatinum caudale|FACIES|SKULL|3
+Palatum osseum|FACIES|SKULL|3
+Fissura palatina|FACIES|SKULL|3
+Canalis interincisivus (eq, ca)|FACIES|SKULL|3
+Fissura interincisiva (bo, su)|FACIES|SKULL|3
+Cavum nasi|FACIES|SKULL|3
+Septum nasi osseum|FACIES|SKULL|3
+Incisura nasoincisiva|FACIES|SKULL|3
+Meatus nasi dorsalis|FACIES|SKULL|4
+Meatus nasi medius|FACIES|SKULL|4
+Meatus nasi ventralis|FACIES|SKULL|4
+Meatus nasi communis|FACIES|SKULL|4
+Canalis nasolacrimalis|FACIES|SKULL|4
+Meatus nasopharyngeus|FACIES|SKULL|4
+Margo orbitalis|FACIES|SKULL|4
+Lig. orbitale (ca, su)|FACIES|SKULL|4
+Fissura orbitalis (eq, ca)|FACIES|SKULL|4
+Foramen orbitorotundum (bo, su)|FACIES|SKULL|4
+Foramen magnum|Os occipitale|SKULL|4
+Pars basilaris|Os occipitale|SKULL|4
+Tuberculum pharyngeum (ca)|Os occipitale|SKULL|4
+Tuberculum musculare|Os occipitale|SKULL|4
+Impressio pontina|Os occipitale|SKULL|4
+Impressio medullaris|Os occipitale|SKULL|4
+Condylus occipitalis|Os occipitale|SKULL|4
+Processus jugularis|Os occipitale|SKULL|4
+Processus paracondylaris|Os occipitale|SKULL|4
+Fossa condylaris dorsalis|Os occipitale|SKULL|4
+Fossa condylaris ventralis|Os occipitale|SKULL|4
+Canalis n. hypoglossi|Os occipitale|SKULL|4
+Canalis condylaris (ca, bo)|Os occipitale|SKULL|4
+Squama occipitalis|Os occipitale|SKULL|4
+Protuberantia occipitalis externa (eq, bo, ca)|Os occipitale|SKULL|4
+Crista nuchae (eq, ca, su)|Os occipitale|SKULL|4
+Linea nuchae (bo)|Os occipitale|SKULL|4
+Protuberantia occipitalis interna (bo, su)|Os occipitale|SKULL|4
+Impressio vermialis|Os occipitale|SKULL|4
+Crista sagittalis interna|Os interparietale|SKULL|4
+Sella turcica|Os basisphenoidale|SKULL|4
+Fossa hypophysialis|Os basisphenoidale|SKULL|4
+Dorsum sellae (Ø: eq)|Os basisphenoidale|SKULL|4
+Processus clinoideus caudalis|Os basisphenoidale|SKULL|4
+Sulcus caroticus (eq, ca)|Os basisphenoidale|SKULL|4
+Foramen rotundum (eq, ca)|Os basisphenoidale|SKULL|4
+Incisura carotica (eq: doubled, su)|Os basisphenoidale|SKULL|4
+Foramen caroticum (ca)|Os basisphenoidale|SKULL|4
+Foramen ovale (ca, bo)|Os basisphenoidale|SKULL|4
+Incisura ovalis (eq, su)|Os basisphenoidale|SKULL|4
+Foramen spinosum (ca)|Os basisphenoidale|SKULL|4
+Incisura spinosa (eq, su)|Os basisphenoidale|SKULL|4
+Fossa piriformis|Os basisphenoidale|SKULL|4
+Spina ossis sphenoidalis|Os basisphenoidale|SKULL|4
+Sulcus n. ophthalmici (ca, eq)|Os basisphenoidale|SKULL|4
+Sulcus n. maxillaris (ca, eq)|Os basisphenoidale|SKULL|4
+Sulcus nn. ophthalmici et maxillaris (bo, su)|Os basisphenoidale|SKULL|4
+Processus pterygoideus|Os basisphenoidale|SKULL|4
+Canalis alaris (eq, ca)|Os basisphenoidale|SKULL|4
+Foramen alare rostrale|Os basisphenoidale|SKULL|4
+Foramen alare caudale|Os basisphenoidale|SKULL|4
+Foramen alare parvum (eq)|Os basisphenoidale|SKULL|4
+Crista pterygoidea (Ø ca)|Os basisphenoidale|SKULL|4
+Canalis pterygoideus|Os basisphenoidale|SKULL|4
+Sulcus n. canalis pterygoidei|Os basisphenoidale|SKULL|4
+Jugum sphenoidale|Os praesphenoidale|SKULL|4
+Rostrum sphenoidale|Os praesphenoidale|SKULL|4
+Crista sphenoidalis|Os praesphenoidale|SKULL|4
+Sulcus chiasmatis|Os praesphenoidale|SKULL|4
+Crista orbitosphenoidalis|Os praesphenoidale|SKULL|4
+Canalis opticus|Os praesphenoidale|SKULL|4
+Foramen opticum|Os praesphenoidale|SKULL|4
+Incisura ethmoidalis (eq)|Os praesphenoidale|SKULL|4
+Processus clinoideus rostralis|Os praesphenoidale|SKULL|4
+Hamulus pterygoideus|Os pterygoideum|SKULL|4
+Pars petrosa|Os temporale|SKULL|4
+Processus mastoideus (Ø su)|Os temporale|SKULL|4
+Canalis facialis|Os temporale|SKULL|4
+Geniculum canalis facialis|Os temporale|SKULL|4
+Canaliculus chordae tympani|Os temporale|SKULL|4
+Impressio n. trigemini (Ø ca)|Os temporale|SKULL|4
+Canalis n. trigemini (ca)|Os temporale|SKULL|4
+Crista partis petrosae (eq, ca)|Os temporale|SKULL|4
+Porus acusticus internus|Os temporale|SKULL|4
+Introitus canalis facialis|Os temporale|SKULL|4
+Arae cochleae|Os temporale|SKULL|4
+Area vestibularis dorsalis|Os temporale|SKULL|4
+Area vestibularis ventralis|Os temporale|SKULL|4
+Meatus acusticus internus|Os temporale|SKULL|4
+Fossa cerebellaris|Os temporale|SKULL|4
+Fossa subarcuata (ca)|Os temporale|SKULL|4
+Aqueductus vestibuli|Os temporale|SKULL|4
+Apertura externa aqueductus vestibuli|Os temporale|SKULL|4
+Canaliculus cochleae|Os temporale|SKULL|4
+Apertura externa canalis cochleae|Os temporale|SKULL|4
+Foramen stylomastoideum|Os temporale|SKULL|4
+Cavum tympani|Os temporale|SKULL|4
+Epitympanium|Os temporale|SKULL|4
+Mesotympanium|Os temporale|SKULL|4
+Hypotympanium [= bulla tympani]|Os temporale|SKULL|4
+Fissura petrotympanica|Os temporale|SKULL|4
+Pars tympanica|Os temporale|SKULL|4
+Meatus acusticus externus|Os temporale|SKULL|4
+Porus acusticus externus|Os temporale|SKULL|4
+Vagina processus styloidei (eq, bo)|Os temporale|SKULL|4
+Processus muscularis|Os temporale|SKULL|4
+Bulla tympanica|Os temporale|SKULL|4
+Septum bullae (ca)|Os temporale|SKULL|4
+Canalis caroticus (ca)|Os temporale|SKULL|4
+Canalis musculotubarius|Os temporale|SKULL|4
+Semicanalis m. tensoris veli palatini|Os temporale|SKULL|4
+Semicanalis tubae auditivae|Os temporale|SKULL|4
+Septum canalis musculotubarii|Os temporale|SKULL|4
+Pars endotympanica (fe)|Os temporale|SKULL|4
+Pars squamosa|Os temporale|SKULL|4
+Crista supramastoidea|Os temporale|SKULL|4
+Tuberculum articulare (eq)|Os temporale|SKULL|4
+Fossa mandibularis|Os temporale|SKULL|4
+Processus retroarticularis|Os temporale|SKULL|4
+Processus occipitalis|Os temporale|SKULL|4
+Foramen retroarticulare (eq, bo, ca)|Os temporale|SKULL|4
+Incisura tympanica|Os temporale|SKULL|4
+Processus retrotympanicus|Os temporale|SKULL|4
+Facies interna|Os parietale|SKULL|4
+Facies externa|Os parietale|SKULL|4
+Foramen supraorbitale (eq)|Os frontale|SKULL|4
+Canalis supraorbitalis (bo, su)|Os frontale|SKULL|4
+Fossa glandulae lacrimalis (eq, bo)|Os frontale|SKULL|4
+Fovea trochlearis|Os frontale|SKULL|4
+Processus cornualis (bo)|Os frontale|SKULL|5
+Sinus frontalis (eq)|Os frontale|SKULL|5
+Sinus frontales (ca, bo, su)|Os frontale|SKULL|5
+Aperturae sinuum frontalium|Os frontale|SKULL|5
+Septa sinuum frontalium|Os frontale|SKULL|5
+Lamina cribrosa|Os ethmoidale|SKULL|5
+Crista galli|Os ethmoidale|SKULL|5
+Labyrinthus ethmoidalis|Os ethmoidale|SKULL|5
+Ethmoturbinalia|Os ethmoidale|SKULL|5
+Ectoturbinalia|Os ethmoidale|SKULL|5
+Endoturbinalia|Os ethmoidale|SKULL|5
+Cellulae ethmoidales|Os ethmoidale|SKULL|5
+Meatus ethmoidales|Os ethmoidale|SKULL|5
+Lamina orbitalis|Os ethmoidale|SKULL|5
+Lamina tectoria|Os ethmoidale|SKULL|5
+Lamina basalis|Os ethmoidale|SKULL|5
+Concha nasalis dorsalis|Os ethmoidale|SKULL|5
+Concha nasalis media|Os ethmoidale|SKULL|5
+Sulcus vomeris|Vomer|SKULL|5
+Crista vomeris|Vomer|SKULL|5
+Ala vomeris|Vomer|SKULL|5
+Processus septalis|Os nasale|SKULL|5
+Foramen lacrimale (eq, bo, ca)|Os lacrimale|SKULL|5
+Foramina lacrimalia (su)|Os lacrimale|SKULL|5
+Processus lacrimalis rostr. (eq, su)|Os lacrimale|SKULL|5
+Processus lacrimalis caud. (eq, bo)|Os lacrimale|SKULL|5
+Fossa m. obliqui ventralis|Os lacrimale|SKULL|5
+Bulla lacrimalis (bo)|Os lacrimale|SKULL|5
+Sinus lacrimalis (bo)|Os lacrimale|SKULL|5
+Corpus maxillae|Maxilla|SKULL|5
+Tuber faciale (Ru)|Maxilla|SKULL|5
+Foramen infraorbitale|Maxilla|SKULL|5
+Canalis infraorbitalis|Maxilla|SKULL|5
+Canalis alveolaris|Maxilla|SKULL|5
+Foramina alveolaria|Maxilla|SKULL|5
+Canalis maxilloincisivus (Ø bo)|Maxilla|SKULL|5
+Tuber maxillae|Maxilla|SKULL|5
+Foramen maxillare|Maxilla|SKULL|5
+Crista conchalis|Maxilla|SKULL|5
+Sinus maxillaris rostralis (eq)|Maxilla|SKULL|5
+Septum sinuum maxillarium (eq)|Maxilla|SKULL|5
+Crista nasalis|Maxilla|SKULL|5
+Sulcus palatinus|Maxilla|SKULL|5
+Corpus ossis incisivi|Os incisivum|SKULL|5
+Facies palatina|Os incisivum|SKULL|5
+Processus nasalis|Os incisivum|SKULL|5
+Lamina sphenoethmoidalis (Ø bo)|Os palatinum|SKULL|5
+Processus sphenoidalis|Os palatinum|SKULL|5
+Lamina horizontalis|Os palatinum|SKULL|5
+Margo liber|Os palatinum|SKULL|5
+Spina nasalis caudalis (ca, su)|Os palatinum|SKULL|5
+Canales palatini minores (ca, bo, su)|Os palatinum|SKULL|5
+Foramina palatina minora (ca, bo, su)|Os palatinum|SKULL|5
+Processus temporalis|Os zygomaticum|SKULL|5
+Corpus mandibulae|Mandibula|SKULL|5
+Pars incisiva|Mandibula|SKULL|5
+Pars molaris|Mandibula|SKULL|5
+Margo ventralis|Mandibula|SKULL|5
+Incisura vasorum facialium (Ø ca)|Mandibula|SKULL|5
+Foramen mentale (eq, bo)|Mandibula|SKULL|5
+Foramina mentalia (ca, su)|Mandibula|SKULL|5
+Facies buccalis|Mandibula|SKULL|5
+Facies lingualis|Mandibula|SKULL|5
+Linea mylohyoidea|Mandibula|SKULL|5
+Ramus mandibulae|Mandibula|SKULL|5
+Angulus mandibulae|Mandibula|SKULL|5
+Processus angularis (ca)|Mandibula|SKULL|5
+Tuberositas m. sternomandibularis (eq)|Mandibula|SKULL|5
+Fossa masseterica|Mandibula|SKULL|5
+Fossa pterygoidea|Mandibula|SKULL|5
+Foramen mandibulae|Mandibula|SKULL|5
+Canalis mandibulae|Mandibula|SKULL|5
+Canalis mandibuloincisivus|Mandibula|SKULL|5
+Processus coronoideus|Mandibula|SKULL|5
+Processus condylaris|Mandibula|SKULL|5
+Caput mandibulae|Mandibula|SKULL|5
+Collum mandibulae|Mandibula|SKULL|5
+Fovea pterygoidea|Mandibula|SKULL|5
+Basihyoideum|Apparatus hyoideus|SKULL|5
+Processus lingualis (eq, bo)|Apparatus hyoideus|SKULL|5
+Keratohyoideum|Apparatus hyoideus|SKULL|5
+Thyreohyoideum|Apparatus hyoideus|SKULL|5
+Epihyoideum|Apparatus hyoideus|SKULL|5
+Stylohyoideum|Apparatus hyoideus|SKULL|5
+Angulus stylohyoideus (eq, bo)|Apparatus hyoideus|SKULL|5
+Tympanohyoideum|Apparatus hyoideus|SKULL|5

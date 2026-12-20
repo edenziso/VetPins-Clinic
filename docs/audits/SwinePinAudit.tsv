@@ -1,0 +1,3 @@
+Target	Set	Source Z (um)	Sections	Distance from plane (um)	Distance to original outline (um)	Closed edges
+swine.visceral.pulmonary	15_3	-37464	3	0.000025	0.000004	Yes
+swine.visceral.laryngeal	15_1	-6300	7	0.000000	0.000003	Yes

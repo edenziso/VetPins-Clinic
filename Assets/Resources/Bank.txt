@@ -1,0 +1,24 @@
+dog.skeletal.os-coxae.L|Os coxae|2|HINDLIMB|Massey University
+dog.skeletal.femur.L|Os femoris|3|HINDLIMB|Massey University
+dog.skeletal.tibia.L|Tibia|3|HINDLIMB|Massey University
+dog.skeletal.fibula.L|Fibula|3|HINDLIMB|Massey University
+dog.skeletal.scapula.L|Scapula|1|FORELIMB|Massey University
+dog.skeletal.humerus.L|Humerus|1|FORELIMB|Massey University
+dog.skeletal.radius.L|Radius|2|FORELIMB|Massey University
+dog.skeletal.ulna.L|Ulna|2|FORELIMB|Massey University
+dog.skeletal.atlas|Atlas|1|TRUNK|Massey University
+dog.skeletal.skull|Cranium|3|SKULL|Massey University
+dog.skeletal.mandible|Mandibula|5|SKULL|Massey University
+horse.skeletal.skull|Cranium|3|SKULL|University of Edinburgh
+horse.skeletal.mandible|Mandibula|5|SKULL|University of Edinburgh
+cow.skeletal.skull|Cranium|3|SKULL|Huis van Hilde
+cow.skeletal.mandible|Mandibula|5|SKULL|Huis van Hilde
+cow.skeletal.atlas|Atlas|1|TRUNK|Huis van Hilde
+cow.skeletal.axis|Axis|1|TRUNK|Huis van Hilde
+cow.skeletal.scapula.L|Scapula|1|FORELIMB|Huis van Hilde
+cow.skeletal.humerus.L|Humerus|1|FORELIMB|Huis van Hilde
+cow.skeletal.radius.L|Radius|2|FORELIMB|Huis van Hilde
+cow.skeletal.ulna.L|Ulna|2|FORELIMB|Huis van Hilde
+cow.skeletal.os-coxae.L|Os coxae|2|HINDLIMB|Huis van Hilde
+cow.skeletal.femur.L|Os femoris|3|HINDLIMB|Huis van Hilde
+cow.skeletal.tibia.L|Tibia|3|HINDLIMB|Huis van Hilde

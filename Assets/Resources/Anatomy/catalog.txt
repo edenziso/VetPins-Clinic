@@ -1,0 +1,286 @@
+dog.skeletal.os-coxae.L|Os coxae|pelvic-limb|scan|dog.skeletal.os-coxae
+dog.skeletal.os-coxae.R|Os coxae|pelvic-limb|scan|dog.skeletal.os-coxae
+dog.skeletal.femur.L|Os femoris|pelvic-limb|scan|dog.skeletal.femur
+dog.skeletal.femur.R|Os femoris|pelvic-limb|scan|dog.skeletal.femur
+dog.skeletal.tibia.L|Tibia|pelvic-limb|scan|dog.skeletal.tibia
+dog.skeletal.tibia.R|Tibia|pelvic-limb|scan|dog.skeletal.tibia
+dog.skeletal.fibula.L|Fibula|pelvic-limb|scan|dog.skeletal.fibula
+dog.skeletal.fibula.R|Fibula|pelvic-limb|scan|dog.skeletal.fibula
+dog.skeletal.scapula.L|Scapula|thoracic-limb|scan|dog.skeletal.scapula
+dog.skeletal.scapula.R|Scapula|thoracic-limb|scan|dog.skeletal.scapula
+dog.skeletal.humerus.L|Humerus|thoracic-limb|scan|dog.skeletal.humerus
+dog.skeletal.humerus.R|Humerus|thoracic-limb|scan|dog.skeletal.humerus
+dog.skeletal.radius.L|Radius|thoracic-limb|scan|dog.skeletal.radius
+dog.skeletal.radius.R|Radius|thoracic-limb|scan|dog.skeletal.radius
+dog.skeletal.ulna.L|Ulna|thoracic-limb|scan|dog.skeletal.ulna
+dog.skeletal.ulna.R|Ulna|thoracic-limb|scan|dog.skeletal.ulna
+dog.skeletal.atlas|Atlas|axial|scan|dog.skeletal.atlas
+dog.skeletal.vertebra-c7|Vertebra cervicalis VII|axial|scan|dog.skeletal.vertebra-c7
+dog.skeletal.vertebra-l1|Vertebra lumbalis I|axial|scan|dog.skeletal.vertebra-l1
+dog.skeletal.skull|Cranium|axial|scan|dog.skeletal.skull
+dog.skeletal.mandible|Mandibula|axial|scan|dog.skeletal.mandible
+dog.skeletal.manubrium|Manubrium sterni|axial|scan|dog.skeletal.manubrium
+dog.skeletal.sacrum|Os sacrum|axial|scan|dog.skeletal.sacrum
+dog.skeletal.vertebrae-caudal.cd1|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd2|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd3|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd4|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd5|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd6|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd7|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd8|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd9|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd10|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd11|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd12|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd13|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd14|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd15|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd16|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd17|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd18|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.vertebrae-caudal.cd19|Vertebrae caudales|axial|scan|dog.skeletal.vertebrae-caudal
+dog.skeletal.patella.L|Patella|pelvic-limb|scan|dog.skeletal.patella
+dog.skeletal.tarsus.L|Ossa tarsi|pelvic-limb|scan|dog.skeletal.tarsus
+dog.skeletal.metatarsus.L|Ossa metatarsalia|pelvic-limb|scan|dog.skeletal.metatarsus
+dog.skeletal.phalanges-pelvic.L|Ossa digitorum pedis|pelvic-limb|scan|dog.skeletal.phalanges-pelvic
+dog.skeletal.carpus.L|Ossa carpi|thoracic-limb|scan|dog.skeletal.carpus
+dog.skeletal.metacarpus.L|Ossa metacarpalia|thoracic-limb|scan|dog.skeletal.metacarpus
+dog.skeletal.phalanges-thoracic.L|Ossa digitorum manus|thoracic-limb|scan|dog.skeletal.phalanges-thoracic
+dog.skeletal.patella.R|Patella|pelvic-limb|scan|dog.skeletal.patella
+dog.skeletal.tarsus.R|Ossa tarsi|pelvic-limb|scan|dog.skeletal.tarsus
+dog.skeletal.metatarsus.R|Ossa metatarsalia|pelvic-limb|scan|dog.skeletal.metatarsus
+dog.skeletal.phalanges-pelvic.R|Ossa digitorum pedis|pelvic-limb|scan|dog.skeletal.phalanges-pelvic
+dog.skeletal.carpus.R|Ossa carpi|thoracic-limb|scan|dog.skeletal.carpus
+dog.skeletal.metacarpus.R|Ossa metacarpalia|thoracic-limb|scan|dog.skeletal.metacarpus
+dog.skeletal.phalanges-thoracic.R|Ossa digitorum manus|thoracic-limb|scan|dog.skeletal.phalanges-thoracic
+dog.skeletal.hyoid|Apparatus hyoideus|axial|scan|dog.skeletal.hyoid
+dog.skeletal.os-penis|Os penis|visceral|scan|dog.skeletal.os-penis
+horse.skeletal.skull|Cranium|axial|scan|horse.skeletal.skull
+horse.skeletal.mandible|Mandibula|axial|scan|horse.skeletal.mandible
+cow.skeletal.skull|Cranium|axial|scan|cow.skeletal.skull
+cow.skeletal.mandible|Mandibula|axial|scan|cow.skeletal.mandible
+cow.skeletal.atlas|Atlas|axial|scan|cow.skeletal.atlas
+cow.skeletal.axis|Axis|axial|scan|cow.skeletal.axis
+cow.skeletal.vertebrae-cervical.c3|Vertebrae cervicales III–VII|axial|scan|cow.skeletal.vertebrae-cervical
+cow.skeletal.vertebrae-cervical.c4|Vertebrae cervicales III–VII|axial|scan|cow.skeletal.vertebrae-cervical
+cow.skeletal.vertebrae-cervical.c5|Vertebrae cervicales III–VII|axial|scan|cow.skeletal.vertebrae-cervical
+cow.skeletal.vertebrae-cervical.c6|Vertebrae cervicales III–VII|axial|scan|cow.skeletal.vertebrae-cervical
+cow.skeletal.vertebrae-cervical.c7|Vertebrae cervicales III–VII|axial|scan|cow.skeletal.vertebrae-cervical
+cow.skeletal.vertebrae-thoracic.t1|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t2|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t3|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t4|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t5|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t6|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t7|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t8|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t9|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t10|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t11|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t12|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-thoracic.t13|Vertebrae thoracicae|axial|scan|cow.skeletal.vertebrae-thoracic
+cow.skeletal.vertebrae-lumbar.l1|Vertebrae lumbales|axial|scan|cow.skeletal.vertebrae-lumbar
+cow.skeletal.vertebrae-lumbar.l2|Vertebrae lumbales|axial|scan|cow.skeletal.vertebrae-lumbar
+cow.skeletal.vertebrae-lumbar.l3|Vertebrae lumbales|axial|scan|cow.skeletal.vertebrae-lumbar
+cow.skeletal.vertebrae-lumbar.l4|Vertebrae lumbales|axial|scan|cow.skeletal.vertebrae-lumbar
+cow.skeletal.vertebrae-lumbar.l5|Vertebrae lumbales|axial|scan|cow.skeletal.vertebrae-lumbar
+cow.skeletal.vertebrae-lumbar.l6|Vertebrae lumbales|axial|scan|cow.skeletal.vertebrae-lumbar
+cow.skeletal.sacrum|Os sacrum|axial|scan|cow.skeletal.sacrum
+cow.skeletal.scapula.L|Scapula|thoracic-limb|scan|cow.skeletal.scapula
+cow.skeletal.scapula.R|Scapula|thoracic-limb|scan|cow.skeletal.scapula
+cow.skeletal.humerus.L|Humerus|thoracic-limb|scan|cow.skeletal.humerus
+cow.skeletal.humerus.R|Humerus|thoracic-limb|scan|cow.skeletal.humerus
+cow.skeletal.radius.L|Radius|thoracic-limb|scan|cow.skeletal.radius
+cow.skeletal.radius.R|Radius|thoracic-limb|scan|cow.skeletal.radius
+cow.skeletal.ulna.L|Ulna|thoracic-limb|scan|cow.skeletal.ulna
+cow.skeletal.ulna.R|Ulna|thoracic-limb|scan|cow.skeletal.ulna
+cow.skeletal.os-coxae.L|Os coxae|pelvic-limb|scan|cow.skeletal.os-coxae
+cow.skeletal.os-coxae.R|Os coxae|pelvic-limb|scan|cow.skeletal.os-coxae
+cow.skeletal.femur.L|Os femoris|pelvic-limb|scan|cow.skeletal.femur
+cow.skeletal.femur.R|Os femoris|pelvic-limb|scan|cow.skeletal.femur
+cow.skeletal.patella.L|Patella|pelvic-limb|scan|cow.skeletal.patella
+cow.skeletal.patella.R|Patella|pelvic-limb|scan|cow.skeletal.patella
+cow.skeletal.tibia.L|Tibia|pelvic-limb|scan|cow.skeletal.tibia
+cow.skeletal.tibia.R|Tibia|pelvic-limb|scan|cow.skeletal.tibia
+cow.skeletal.tarsus.L|Ossa tarsi|pelvic-limb|scan|cow.skeletal.tarsus
+cow.skeletal.tarsus.R|Ossa tarsi|pelvic-limb|scan|cow.skeletal.tarsus
+cow.skeletal.metatarsus.L|Ossa metatarsalia III et IV|pelvic-limb|scan|cow.skeletal.metatarsus
+cow.skeletal.metatarsus.R|Ossa metatarsalia III et IV|pelvic-limb|scan|cow.skeletal.metatarsus
+cow.skeletal.phalanges-pelvic.L|Ossa digitorum pedis|pelvic-limb|scan|cow.skeletal.phalanges-pelvic
+cow.skeletal.phalanges-pelvic.R|Ossa digitorum pedis|pelvic-limb|scan|cow.skeletal.phalanges-pelvic
+cow.skeletal.phalanges-thoracic.L|Ossa digitorum manus|thoracic-limb|scan|cow.skeletal.phalanges-thoracic
+cow.skeletal.phalanges-thoracic.R|Ossa digitorum manus|thoracic-limb|scan|cow.skeletal.phalanges-thoracic
+cow.skeletal.metacarpus.L|Ossa metacarpalia III et IV|thoracic-limb|scan|cow.skeletal.metacarpus
+cow.skeletal.metacarpus.R|Ossa metacarpalia III et IV|thoracic-limb|scan|cow.skeletal.metacarpus
+pig.skeletal.calcaneus|Calcaneus|pelvic-limb|template|pig.skeletal.calcaneus
+dog.muscular.gluteus-medius.L|M. gluteus medius|pelvic-limb|scan|dog.muscular.gluteus-medius.L
+dog.muscular.gluteus-superficialis.L|M. gluteus superficialis|pelvic-limb|scan|dog.muscular.gluteus-superficialis.L
+dog.muscular.gluteus-profundus.L|M. gluteus profundus|pelvic-limb|scan|dog.muscular.gluteus-profundus.L
+dog.muscular.tensor-fasciae-latae.L|M. tensor fasciae latae|pelvic-limb|scan|dog.muscular.tensor-fasciae-latae.L
+dog.muscular.biceps-femoris.L|M. biceps femoris|pelvic-limb|scan|dog.muscular.biceps-femoris.L
+dog.muscular.semitendinosus.L|M. semitendinosus|pelvic-limb|scan|dog.muscular.semitendinosus.L
+dog.muscular.semimembranosus.L|M. semimembranosus|pelvic-limb|scan|dog.muscular.semimembranosus.L
+dog.muscular.gracilis.L|M. gracilis|pelvic-limb|scan|dog.muscular.gracilis.L
+dog.muscular.sartorius.cranial.L|M. sartorius (cranial part)|pelvic-limb|scan|dog.muscular.sartorius.cranial.L
+dog.muscular.sartorius.caudal.L|M. sartorius (caudal part)|pelvic-limb|scan|dog.muscular.sartorius.caudal.L
+dog.muscular.quadriceps-femoris.rectus-femoris.L|M. rectus femoris|pelvic-limb|scan|dog.muscular.quadriceps-femoris.rectus-femoris.L
+dog.muscular.quadriceps-femoris.vastus-lateralis.L|M. vastus lateralis|pelvic-limb|scan|dog.muscular.quadriceps-femoris.vastus-lateralis.L
+dog.muscular.quadriceps-femoris.vastus-medialis.L|M. vastus medialis|pelvic-limb|scan|dog.muscular.quadriceps-femoris.vastus-medialis.L
+dog.muscular.quadriceps-femoris.vastus-intermedius.L|M. vastus intermedius|pelvic-limb|scan|dog.muscular.quadriceps-femoris.vastus-intermedius.L
+dog.muscular.iliopsoas.L|M. iliopsoas|pelvic-limb|scan|dog.muscular.iliopsoas.L
+dog.muscular.pectineus.L|M. pectineus|pelvic-limb|scan|dog.muscular.pectineus.L
+dog.muscular.adductor.L|M. adductor|pelvic-limb|scan|dog.muscular.adductor.L
+dog.muscular.obturator-externus.L|M. obturatorius externus|pelvic-limb|scan|dog.muscular.obturator-externus.L
+dog.muscular.obturator-internus.L|M. obturatorius internus|pelvic-limb|scan|dog.muscular.obturator-internus.L
+dog.muscular.gemelli.L|Mm. gemelli|pelvic-limb|scan|dog.muscular.gemelli.L
+dog.muscular.quadratus-femoris.L|M. quadratus femoris|pelvic-limb|scan|dog.muscular.quadratus-femoris.L
+dog.muscular.gastrocnemius.lateral.L|M. gastrocnemius (lateral head)|pelvic-limb|scan|dog.muscular.gastrocnemius.lateral.L
+dog.muscular.gastrocnemius.medial.L|M. gastrocnemius (medial head)|pelvic-limb|scan|dog.muscular.gastrocnemius.medial.L
+dog.muscular.flexor-digitorum-superficialis-pelvic.L|M. flexor digitorum superficialis|pelvic-limb|scan|dog.muscular.flexor-digitorum-superficialis-pelvic.L
+dog.muscular.flexor-digitorum-profundus-pelvic.lateral.L|M. flexor digitorum profundus (lateral)|pelvic-limb|scan|dog.muscular.flexor-digitorum-profundus-pelvic.lateral.L
+dog.muscular.flexor-digitorum-profundus-pelvic.medial.L|M. flexor digitorum profundus (medial)|pelvic-limb|scan|dog.muscular.flexor-digitorum-profundus-pelvic.medial.L
+dog.muscular.popliteus.L|M. popliteus|pelvic-limb|scan|dog.muscular.popliteus.L
+dog.muscular.tibialis-cranialis.L|M. tibialis cranialis|pelvic-limb|scan|dog.muscular.tibialis-cranialis.L
+dog.muscular.extensor-digitorum-longus.L|M. extensor digitorum longus|pelvic-limb|scan|dog.muscular.extensor-digitorum-longus.L
+dog.muscular.fibularis-longus.L|M. fibularis longus|pelvic-limb|scan|dog.muscular.fibularis-longus.L
+dog.muscular.extensor-digitorum-lateralis.L|M. extensor digitorum lateralis|pelvic-limb|scan|dog.muscular.extensor-digitorum-lateralis.L
+dog.visceral.brain.cerebrum|Cerebrum|nervous|modeled|dog.visceral.brain.cerebrum
+dog.visceral.brain.cerebellum|Cerebellum|nervous|modeled|dog.visceral.brain.cerebellum
+dog.visceral.brain.brainstem|Truncus encephali|nervous|modeled|dog.visceral.brain.brainstem
+dog.visceral.heart|Cor|cardiovascular|scan|dog.visceral.heart
+dog.visceral.aorta|Aorta|cardiovascular|modeled|dog.visceral.aorta
+dog.visceral.venae-cavae|Venae cavae|cardiovascular|modeled|dog.visceral.venae-cavae
+dog.visceral.pulmonary-trunk|Truncus pulmonalis et aa. pulmonales|cardiovascular|scan|dog.visceral.pulmonary-trunk
+dog.visceral.pulmonary-veins|Venae pulmonales|cardiovascular|scan|dog.visceral.pulmonary-veins
+dog.joint.shoulder|Art. humeri|joint|assembly|dog.joint.shoulder
+dog.joint.elbow|Art. cubiti|joint|assembly|dog.joint.elbow
+dog.joint.hip|Art. coxae|joint|assembly|dog.joint.hip
+dog.joint.stifle|Art. genus|joint|assembly|dog.joint.stifle
+cow.visceral.heart|Cor|cardiovascular|scan|cow.visceral.heart
+cow.visceral.rumen|Rumen|digestive|scan|cow.visceral.rumen
+cow.visceral.reticulum|Reticulum|digestive|scan|cow.visceral.reticulum
+cow.visceral.omasum|Omasum|digestive|scan|cow.visceral.omasum
+cow.visceral.abomasum|Abomasum|digestive|scan|cow.visceral.abomasum
+cow.joint.shoulder|Art. humeri|joint|assembly|cow.joint.shoulder
+cow.joint.elbow|Art. cubiti|joint|assembly|cow.joint.elbow
+cow.joint.hip|Art. coxae|joint|assembly|cow.joint.hip
+cow.joint.stifle|Art. genus|joint|assembly|cow.joint.stifle
+horse.visceral.heart|Cor|cardiovascular|scan|horse.visceral.heart
+horse.visceral.large-colon|Colon ascendens|digestive|modeled|horse.visceral.large-colon
+cat.visceral.brain.cerebrum|Cerebrum|nervous|modeled|cat.visceral.brain.cerebrum
+cat.visceral.brain.cerebellum|Cerebellum|nervous|modeled|cat.visceral.brain.cerebellum
+cat.visceral.brain.brainstem|Truncus encephali|nervous|modeled|cat.visceral.brain.brainstem
+mini.skeletal.C6.Female|Vertebra cervicalis 6|TRUNK|scan|mini.skeletal.C6.Female
+mini.skeletal.C7.Female|Vertebra cervicalis 7|TRUNK|scan|mini.skeletal.C7.Female
+mini.skeletal.L5.Female|Vertebra lumbalis 5|TRUNK|scan|mini.skeletal.L5.Female
+mini.skeletal.L6.Female|Vertebra lumbalis 6|TRUNK|scan|mini.skeletal.L6.Female
+mini.skeletal.T4.Female|Vertebra thoracica 4|TRUNK|scan|mini.skeletal.T4.Female
+mini.skeletal.T5.Female|Vertebra thoracica 5|TRUNK|scan|mini.skeletal.T5.Female
+mini.skeletal.C6.Male|Vertebra cervicalis 6|TRUNK|scan|mini.skeletal.C6.Male
+mini.skeletal.C7.Male|Vertebra cervicalis 7|TRUNK|scan|mini.skeletal.C7.Male
+mini.skeletal.L5.Male|Vertebra lumbalis 5|TRUNK|scan|mini.skeletal.L5.Male
+mini.skeletal.L6.Male|Vertebra lumbalis 6|TRUNK|scan|mini.skeletal.L6.Male
+mini.skeletal.T4.Male|Vertebra thoracica 4|TRUNK|scan|mini.skeletal.T4.Male
+mini.skeletal.T5.Male|Vertebra thoracica 5|TRUNK|scan|mini.skeletal.T5.Male
+horse.visceral.orbitofrontal-region|Orbitofrontal region|equine-atlas|MRI|horse.visceral.orbitofrontal-region
+horse.visceral.frontal-region|Frontal region|equine-atlas|MRI|horse.visceral.frontal-region
+horse.visceral.retrosplenial-cortex|Retrosplenial cortex|equine-atlas|MRI|horse.visceral.retrosplenial-cortex
+horse.visceral.occipital-region|Occipital region|equine-atlas|MRI|horse.visceral.occipital-region
+horse.visceral.parahippocampal-cortex|Parahippocampal cortex|equine-atlas|MRI|horse.visceral.parahippocampal-cortex
+horse.visceral.postcentral-region|Postcentral region|equine-atlas|MRI|horse.visceral.postcentral-region
+horse.visceral.precentral-gyrus|Precentral gyrus|equine-atlas|MRI|horse.visceral.precentral-gyrus
+horse.visceral.primary-somatosensorial-area|Primary somatosensorial area|equine-atlas|MRI|horse.visceral.primary-somatosensorial-area
+horse.visceral.superior-temporal-region|Superior temporal region|equine-atlas|MRI|horse.visceral.superior-temporal-region
+horse.visceral.thalamus|Thalamus|equine-atlas|MRI|horse.visceral.thalamus
+horse.visceral.olfactory-bulb|Olfactory bulb|equine-atlas|MRI|horse.visceral.olfactory-bulb
+horse.visceral.cerebellum|Cerebellum|equine-atlas|MRI|horse.visceral.cerebellum
+horse.visceral.amygdala|Amygdala|equine-atlas|MRI|horse.visceral.amygdala
+horse.visceral.hippocampus|Hippocampus|equine-atlas|MRI|horse.visceral.hippocampus
+horse.visceral.putamen|Putamen|equine-atlas|MRI|horse.visceral.putamen
+horse.visceral.caudate|Caudate|equine-atlas|MRI|horse.visceral.caudate
+horse.visceral.hypothalamic-nuclei|Hypothalamic nuclei|equine-atlas|MRI|horse.visceral.hypothalamic-nuclei
+horse.visceral.fornix|Fornix|equine-atlas|MRI|horse.visceral.fornix
+horse.visceral.nucleus-accumbens|Nucleus accumbens|equine-atlas|MRI|horse.visceral.nucleus-accumbens
+horse.visceral.corpus-callosum|Corpus callosum|equine-atlas|MRI|horse.visceral.corpus-callosum
+horse.visceral.preoptic-hypothalamic-area|Preoptic hypothalamic area|equine-atlas|MRI|horse.visceral.preoptic-hypothalamic-area
+horse.visceral.striatum|Striatum|equine-atlas|MRI|horse.visceral.striatum
+horse.visceral.arbor-vitae|Arbor vitae|equine-atlas|MRI|horse.visceral.arbor-vitae
+horse.visceral.medulla-oblongata|Medulla oblongata|equine-atlas|MRI|horse.visceral.medulla-oblongata
+horse.visceral.pons|Pons|equine-atlas|MRI|horse.visceral.pons
+horse.visceral.midbrain|Midbrain|equine-atlas|MRI|horse.visceral.midbrain
+horse.visceral.3rd-ventricle|3rd ventricle|equine-atlas|MRI|horse.visceral.3rd-ventricle
+horse.visceral.lateral-ventricles|Lateral ventricles|equine-atlas|MRI|horse.visceral.lateral-ventricles
+horse.visceral.internal-capsule|Internal capsule|equine-atlas|MRI|horse.visceral.internal-capsule
+mini.visceral.GM|Grey matter|tissue-map|MRI|mini.visceral.GM
+mini.visceral.WM|White matter|tissue-map|MRI|mini.visceral.WM
+swine.visceral.pulmonary|Pulmonary Branch|vagus|microCT|swine.visceral.pulmonary
+swine.visceral.laryngeal|Recurrent Laryngeal Branch|vagus|microCT|swine.visceral.laryngeal
+horse.visceral.cornell-amygdala|Amygdala|cornell-horse|MRI|horse.visceral.cornell-amygdala
+horse.visceral.cornell-caudate-nuclei|Caudate nuclei|cornell-horse|MRI|horse.visceral.cornell-caudate-nuclei
+horse.visceral.cornell-corpus-callosum|Corpus callosum|cornell-horse|MRI|horse.visceral.cornell-corpus-callosum
+horse.visceral.cornell-fornix|Fornix|cornell-horse|MRI|horse.visceral.cornell-fornix
+horse.visceral.cornell-globus-pallidus|Globus pallidus|cornell-horse|MRI|horse.visceral.cornell-globus-pallidus
+horse.visceral.cornell-hypothalamus|Hypothalamus|cornell-horse|MRI|horse.visceral.cornell-hypothalamus
+horse.visceral.cornell-left-hippocampus|Left hippocampus|cornell-horse|MRI|horse.visceral.cornell-left-hippocampus
+horse.visceral.cornell-medulla-oblongata|Medulla oblongata|cornell-horse|MRI|horse.visceral.cornell-medulla-oblongata
+horse.visceral.cornell-mesencephalon|Mesencephalon|cornell-horse|MRI|horse.visceral.cornell-mesencephalon
+horse.visceral.cornell-olfactory-bulbs|Olfactory bulbs|cornell-horse|MRI|horse.visceral.cornell-olfactory-bulbs
+horse.visceral.cornell-optic-pathway|Optic pathway|cornell-horse|MRI|horse.visceral.cornell-optic-pathway
+horse.visceral.cornell-pineal-gland|Pineal gland|cornell-horse|MRI|horse.visceral.cornell-pineal-gland
+horse.visceral.cornell-pons|Pons|cornell-horse|MRI|horse.visceral.cornell-pons
+horse.visceral.cornell-right-hippocampus|Right hippocampus|cornell-horse|MRI|horse.visceral.cornell-right-hippocampus
+horse.visceral.cornell-rostral-commissure|Rostral commissure|cornell-horse|MRI|horse.visceral.cornell-rostral-commissure
+horse.visceral.cornell-thalamus|Thalamus|cornell-horse|MRI|horse.visceral.cornell-thalamus
+piglet.visceral.illinois-caudate|Caudate|illinois-piglet|MRI|piglet.visceral.illinois-caudate
+piglet.visceral.illinois-cerebellum|Cerebellum|illinois-piglet|MRI|piglet.visceral.illinois-cerebellum
+piglet.visceral.illinois-cerebral-aqueduct|Cerebral aqueduct|illinois-piglet|MRI|piglet.visceral.illinois-cerebral-aqueduct
+piglet.visceral.illinois-corpus-callosum|Corpus callosum|illinois-piglet|MRI|piglet.visceral.illinois-corpus-callosum
+piglet.visceral.illinois-fourth-ventricle|Fourth ventricle|illinois-piglet|MRI|piglet.visceral.illinois-fourth-ventricle
+piglet.visceral.illinois-hypothalamus|Hypothalamus|illinois-piglet|MRI|piglet.visceral.illinois-hypothalamus
+piglet.visceral.illinois-internal-capsule|Internal capsule|illinois-piglet|MRI|piglet.visceral.illinois-internal-capsule
+piglet.visceral.illinois-lateral-ventricle|Lateral ventricle|illinois-piglet|MRI|piglet.visceral.illinois-lateral-ventricle
+piglet.visceral.illinois-left-cortex|Left cortex|illinois-piglet|MRI|piglet.visceral.illinois-left-cortex
+piglet.visceral.illinois-left-hippocampus|Left hippocampus|illinois-piglet|MRI|piglet.visceral.illinois-left-hippocampus
+piglet.visceral.illinois-medulla-oblongata|Medulla oblongata|illinois-piglet|MRI|piglet.visceral.illinois-medulla-oblongata
+piglet.visceral.illinois-midbrain|Midbrain|illinois-piglet|MRI|piglet.visceral.illinois-midbrain
+piglet.visceral.illinois-olfactory-bulb|Olfactory bulb|illinois-piglet|MRI|piglet.visceral.illinois-olfactory-bulb
+piglet.visceral.illinois-pons|Pons|illinois-piglet|MRI|piglet.visceral.illinois-pons
+piglet.visceral.illinois-putamen-and-globus-pallidus|Putamen and globus pallidus|illinois-piglet|MRI|piglet.visceral.illinois-putamen-and-globus-pallidus
+piglet.visceral.illinois-right-cortex|Right cortex|illinois-piglet|MRI|piglet.visceral.illinois-right-cortex
+piglet.visceral.illinois-right-hippocampus|Right hippocampus|illinois-piglet|MRI|piglet.visceral.illinois-right-hippocampus
+piglet.visceral.illinois-thalamus|Thalamus|illinois-piglet|MRI|piglet.visceral.illinois-thalamus
+piglet.visceral.illinois-third-ventricle|Third ventricle|illinois-piglet|MRI|piglet.visceral.illinois-third-ventricle
+horse.visceral.anterior-cingulate-region|Anterior cingulate region|equine-atlas|MRI|horse.visceral.anterior-cingulate-region
+horse.visceral.angular-region|Angular region|equine-atlas|MRI|horse.visceral.angular-region
+horse.visceral.anteromedial-cingulate-region|Anteromedial cingulate region|equine-atlas|MRI|horse.visceral.anteromedial-cingulate-region
+horse.visceral.anterior-insular-region|Anterior insular region|equine-atlas|MRI|horse.visceral.anterior-insular-region
+horse.visceral.cuneus-precuneus|Cuneus/precuneus|equine-atlas|MRI|horse.visceral.cuneus-precuneus
+horse.visceral.anterior-supramarginal-region|Anterior supramarginal region|equine-atlas|MRI|horse.visceral.anterior-supramarginal-region
+horse.visceral.frontal-anteromedial-region|Frontal anteromedial region|equine-atlas|MRI|horse.visceral.frontal-anteromedial-region
+horse.visceral.caudoposterior-cingulate-region|Caudoposterior cingulate region|equine-atlas|MRI|horse.visceral.caudoposterior-cingulate-region
+horse.visceral.frontal-anterolateral-region|Frontal anterolateral region|equine-atlas|MRI|horse.visceral.frontal-anterolateral-region
+horse.visceral.posterior-cingulate-region|Posterior cingulate region|equine-atlas|MRI|horse.visceral.posterior-cingulate-region
+horse.visceral.posteromedial-cingulate-region|Posteromedial cingulate region|equine-atlas|MRI|horse.visceral.posteromedial-cingulate-region
+horse.visceral.inferior-frontal-region|Inferior frontal region|equine-atlas|MRI|horse.visceral.inferior-frontal-region
+horse.visceral.inferior-temporal-region|Inferior temporal region|equine-atlas|MRI|horse.visceral.inferior-temporal-region
+horse.visceral.superior-frontal-region|Superior frontal region|equine-atlas|MRI|horse.visceral.superior-frontal-region
+horse.visceral.medial-insular-region|Medial insular region|equine-atlas|MRI|horse.visceral.medial-insular-region
+horse.visceral.middle-frontal-region|Middle frontal region|equine-atlas|MRI|horse.visceral.middle-frontal-region
+horse.visceral.paracentral-lobule|Paracentral lobule|equine-atlas|MRI|horse.visceral.paracentral-lobule
+horse.visceral.parietal-operculum-region|Parietal operculum region|equine-atlas|MRI|horse.visceral.parietal-operculum-region
+horse.visceral.posterior-insular-region|Posterior insular region|equine-atlas|MRI|horse.visceral.posterior-insular-region
+horse.visceral.posterior-supramarginal-region|Posterior supramarginal region|equine-atlas|MRI|horse.visceral.posterior-supramarginal-region
+horse.visceral.secondary-somatosensorial-area|Secondary somatosensorial area|equine-atlas|MRI|horse.visceral.secondary-somatosensorial-area
+horse.visceral.supraparietal-region|Supraparietal region|equine-atlas|MRI|horse.visceral.supraparietal-region
+horse.visceral.periaqueductal-grey-substance|Periaqueductal grey substance|equine-atlas|MRI|horse.visceral.periaqueductal-grey-substance
+horse.visceral.optical-pathways|Optical pathways|equine-atlas|MRI|horse.visceral.optical-pathways
+horse.visceral.lateral-septum|Lateral septum|equine-atlas|MRI|horse.visceral.lateral-septum
+horse.visceral.white-matter-bundles|White matter bundles|equine-atlas|MRI|horse.visceral.white-matter-bundles
+horse.visceral.nucleus-of-vertical-limb-of-diagonal-band|Nucleus of vertical limb of diagonal band|equine-atlas|MRI|horse.visceral.nucleus-of-vertical-limb-of-diagonal-band
+horse.visceral.septum|Septum|equine-atlas|MRI|horse.visceral.septum
+horse.visceral.anterior-commissure|Anterior commissure|equine-atlas|MRI|horse.visceral.anterior-commissure
+horse.visceral.central-canal|Central canal|equine-atlas|MRI|horse.visceral.central-canal
+horse.visceral.subfornical-organ|Subfornical organ|equine-atlas|MRI|horse.visceral.subfornical-organ
+horse.visceral.stria-terminalis|Stria terminalis|equine-atlas|MRI|horse.visceral.stria-terminalis
+horse.visceral.rhinocele|Rhinocele|equine-atlas|MRI|horse.visceral.rhinocele

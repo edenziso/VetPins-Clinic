@@ -1,0 +1,17 @@
+cat-3|cat-3-8b64b70050b1ec91.bin|540333
+cow-0|cow-0-29ce140369d976db.bin|7253797
+cow-3|cow-3-1c3d3c6c8375ac3d.bin|538349
+cow-4|cow-4-5e9311b6cb64f1cf.bin|1295696
+cow-2|cow-2-4d8754fdb5af7675.bin|1567870
+dog-0|dog-0-fb488b37f0a759a3.bin|6845335
+dog-1|dog-1-f0d59396a37a40a2.bin|2513059
+dog-3|dog-3-77e0b2bc21bdf46a.bin|1962956
+dog-2|dog-2-927b15a1cb5a5a06.bin|1800430
+horse-0|horse-0-28284153fe5beec3.bin|1067592
+horse-3|horse-3-87c6fe6519d99a92.bin|25028606
+horse-4|horse-4-43d2601655d3d5a4.bin|690583
+mini-0|mini-0-f8749b2df4284d41.bin|5404912
+mini-3|mini-3-62f43de104e84c25.bin|3008213
+pig-0|pig-0-b2240eecfcc25b72.bin|819278
+piglet-3|piglet-3-03112f068b5932c2.bin|5257177
+swine-3|swine-3-28c4c5c768953583.bin|46182

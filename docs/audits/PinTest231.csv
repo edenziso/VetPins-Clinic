@@ -1,0 +1,232 @@
+Target,Expected answer,Triangle,First visible hit,Within viewport,Single matching option,Prior evidence,Faculty review
+cat.visceral.brain.cerebrum,Cerebrum,68,True,True,True,3D target only,Pending
+cat.visceral.brain.cerebellum,Cerebellum,1662,True,True,True,3D target only,Pending
+cat.visceral.brain.brainstem,Truncus encephali,64,True,True,True,3D target only,Pending
+cow.skeletal.skull,Cranium,19416,True,True,True,3D target only,Pending
+cow.skeletal.mandible,Mandibula,10100,True,True,True,3D target only,Pending
+cow.skeletal.atlas,Atlas,799,True,True,True,3D target only,Pending
+cow.skeletal.axis,Axis,2227,True,True,True,3D target only,Pending
+cow.skeletal.scapula.L,Scapula,5569,True,True,True,3D target only,Pending
+cow.skeletal.humerus.L,Humerus,638,True,True,True,3D target only,Pending
+cow.skeletal.radius.L,Radius,4681,True,True,True,3D target only,Pending
+cow.skeletal.ulna.L,Ulna,5690,True,True,True,3D target only,Pending
+cow.skeletal.os-coxae.L,Os coxae,7168,True,True,True,3D target only,Pending
+cow.skeletal.femur.L,Os femoris,3333,True,True,True,3D target only,Pending
+cow.skeletal.tibia.L,Tibia,1875,True,True,True,3D target only,Pending
+cow.skeletal.mandible#Corpus mandibulae,Corpus mandibulae,7330,True,True,True,Registered triangle + visual check,Pending
+cow.skeletal.mandible#Ramus mandibulae,Ramus mandibulae,17723,True,True,True,Registered triangle + visual check,Pending
+cow.skeletal.femur.L#Corpus ossis femoris,Corpus ossis femoris,3416,True,True,True,Registered triangle + visual check,Pending
+cow.skeletal.femur.L#Caput ossis femoris,Caput ossis femoris,8415,True,True,True,Registered triangle + visual check,Pending
+cow.skeletal.humerus.L#Corpus humeri,Corpus humeri,826,True,True,True,Registered triangle + visual check,Pending
+cow.skeletal.tibia.L#Corpus tibiae,Corpus tibiae,1873,True,True,True,Registered triangle + visual check,Pending
+cow.skeletal.radius.L#Corpus radii,Corpus radii,4909,True,True,True,Registered triangle + visual check,Pending
+cow.skeletal.skull#Arcus zygomaticus,Arcus zygomaticus,34154,True,True,True,Registered triangle + visual check,Pending
+cow.skeletal.skull#Corpus maxillae,Corpus maxillae,17330,True,True,True,Registered triangle + visual check,Pending
+cow.joint.shoulder,Art. humeri,15545,True,True,True,Projected joint contact + visual check,Pending
+cow.joint.elbow,Art. cubiti,17865,True,True,True,Projected joint contact + visual check,Pending
+cow.joint.hip,Art. coxae,125,True,True,True,Projected joint contact + visual check,Pending
+cow.joint.stifle,Art. genus,14996,True,True,True,Projected joint contact + visual check,Pending
+cow.visceral.heart,Cor,20233,True,True,True,3D target only,Pending
+cow.visceral.rumen,Rumen,253,True,True,True,3D target only,Pending
+cow.visceral.reticulum,Reticulum,7688,True,True,True,3D target only,Pending
+cow.visceral.omasum,Omasum,5297,True,True,True,3D target only,Pending
+cow.visceral.abomasum,Abomasum,6330,True,True,True,3D target only,Pending
+dog.skeletal.os-coxae.L,Os coxae,5142,True,True,True,3D target only,Pending
+dog.skeletal.femur.L,Os femoris,5144,True,True,True,3D target only,Pending
+dog.skeletal.tibia.L,Tibia,3770,True,True,True,3D target only,Pending
+dog.skeletal.fibula.L,Fibula,3552,True,True,True,3D target only,Pending
+dog.skeletal.scapula.L,Scapula,6847,True,True,True,3D target only,Pending
+dog.skeletal.humerus.L,Humerus,2239,True,True,True,3D target only,Pending
+dog.skeletal.radius.L,Radius,9198,True,True,True,3D target only,Pending
+dog.skeletal.ulna.L,Ulna,5672,True,True,True,3D target only,Pending
+dog.skeletal.atlas,Atlas,911,True,True,True,3D target only,Pending
+dog.skeletal.skull,Cranium,29232,True,True,True,3D target only,Pending
+dog.skeletal.mandible,Mandibula,640,True,True,True,3D target only,Pending
+dog.skeletal.scapula.L#Fossa supraspinata,Fossa supraspinata,7067,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.scapula.L#Fossa infraspinata,Fossa infraspinata,6856,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.scapula.L#Spina scapulae,Spina scapulae,1919,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.scapula.L#Fossa subscapularis,Fossa subscapularis,167,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.scapula.L#Collum scapulae,Collum scapulae,7309,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.humerus.L#Corpus humeri,Corpus humeri,6532,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.humerus.L#Caput humeri,Caput humeri,5270,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.humerus.L#Condylus humeri,Condylus humeri,1258,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.radius.L#Corpus radii,Corpus radii,5017,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.radius.L#Caput radii,Caput radii,4083,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.ulna.L#Corpus ulnae,Corpus ulnae,5632,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.ulna.L#Olecranon,Olecranon,3214,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.femur.L#Caput ossis femoris,Caput ossis femoris,9752,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.femur.L#Trochanter major,Trochanter major,10739,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.femur.L#Corpus ossis femoris,Corpus ossis femoris,3993,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.femur.L#Collum ossis femoris,Collum ossis femoris,10738,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.tibia.L#Corpus tibiae,Corpus tibiae,3580,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.os-coxae.L#Acetabulum,Acetabulum,2139,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.os-coxae.L#Ala ossis ilii,Ala ossis ilii,3607,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.os-coxae.L#Tuber ischiadicum,Tuber ischiadicum,4513,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.mandible#Corpus mandibulae,Corpus mandibulae,8632,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.mandible#Processus coronoideus,Processus coronoideus,433,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.mandible#Fossa masseterica,Fossa masseterica,3075,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.mandible#Processus condylaris,Processus condylaris,1276,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.fibula.L#Corpus fibulae,Corpus fibulae,3022,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.fibula.L#Caput fibulae,Caput fibulae,3189,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.atlas#Arcus dorsalis,Arcus dorsalis,1527,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.atlas#Arcus ventralis,Arcus ventralis,2140,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.skull#Arcus zygomaticus,Arcus zygomaticus,29038,True,True,True,Registered triangle + visual check,Pending
+dog.skeletal.skull#Corpus maxillae,Corpus maxillae,25789,True,True,True,Registered triangle + visual check,Pending
+dog.muscular.gluteus-medius.L,M. gluteus medius,591,True,True,True,3D target only,Pending
+dog.muscular.gluteus-superficialis.L,M. gluteus superficialis,596,True,True,True,3D target only,Pending
+dog.muscular.gluteus-profundus.L,M. gluteus profundus,1626,True,True,True,3D target only,Pending
+dog.muscular.tensor-fasciae-latae.L,M. tensor fasciae latae,1852,True,True,True,3D target only,Pending
+dog.muscular.biceps-femoris.L,M. biceps femoris,957,True,True,True,3D target only,Pending
+dog.muscular.semitendinosus.L,M. semitendinosus,678,True,True,True,3D target only,Pending
+dog.muscular.semimembranosus.L,M. semimembranosus,1829,True,True,True,3D target only,Pending
+dog.muscular.gracilis.L,M. gracilis,908,True,True,True,3D target only,Pending
+dog.muscular.quadriceps-femoris.rectus-femoris.L,M. rectus femoris,644,True,True,True,3D target only,Pending
+dog.muscular.quadriceps-femoris.vastus-lateralis.L,M. vastus lateralis,1342,True,True,True,3D target only,Pending
+dog.muscular.quadriceps-femoris.vastus-medialis.L,M. vastus medialis,988,True,True,True,3D target only,Pending
+dog.muscular.quadriceps-femoris.vastus-intermedius.L,M. vastus intermedius,1044,True,True,True,3D target only,Pending
+dog.muscular.iliopsoas.L,M. iliopsoas,1191,True,True,True,3D target only,Pending
+dog.muscular.pectineus.L,M. pectineus,768,True,True,True,3D target only,Pending
+dog.muscular.obturator-externus.L,M. obturatorius externus,697,True,True,True,3D target only,Pending
+dog.muscular.obturator-internus.L,M. obturatorius internus,586,True,True,True,3D target only,Pending
+dog.muscular.gemelli.L,Mm. gemelli,791,True,True,True,3D target only,Pending
+dog.muscular.quadratus-femoris.L,M. quadratus femoris,938,True,True,True,3D target only,Pending
+dog.muscular.gastrocnemius.lateral.L,M. gastrocnemius (lateral head),423,True,True,True,3D target only,Pending
+dog.muscular.gastrocnemius.medial.L,M. gastrocnemius (medial head),750,True,True,True,3D target only,Pending
+dog.muscular.flexor-digitorum-superficialis-pelvic.L,M. flexor digitorum superficialis,17,True,True,True,3D target only,Pending
+dog.muscular.popliteus.L,M. popliteus,668,True,True,True,3D target only,Pending
+dog.muscular.tibialis-cranialis.L,M. tibialis cranialis,151,True,True,True,3D target only,Pending
+dog.muscular.extensor-digitorum-lateralis.L,M. extensor digitorum lateralis,970,True,True,True,3D target only,Pending
+dog.joint.shoulder,Art. humeri,2990,True,True,True,Projected joint contact + visual check,Pending
+dog.joint.elbow,Art. cubiti,6060,True,True,True,Projected joint contact + visual check,Pending
+dog.joint.hip,Art. coxae,12189,True,True,True,Projected joint contact + visual check,Pending
+dog.joint.stifle,Art. genus,15523,True,True,True,Projected joint contact + visual check,Pending
+dog.visceral.brain.cerebrum,Cerebrum,1542,True,True,True,3D target only,Pending
+dog.visceral.brain.cerebellum,Cerebellum,46,True,True,True,3D target only,Pending
+dog.visceral.brain.brainstem,Truncus encephali,46,True,True,True,3D target only,Pending
+dog.visceral.heart,Cor,2392,True,True,True,3D target only,Pending
+dog.visceral.aorta,Aorta,5905,True,True,True,3D target only,Pending
+dog.visceral.venae-cavae,Venae cavae,5826,True,True,True,3D target only,Pending
+dog.visceral.pulmonary-trunk,Truncus pulmonalis et aa. pulmonales,6877,True,True,True,3D target only,Pending
+dog.visceral.pulmonary-veins,Venae pulmonales,4313,True,True,True,3D target only,Pending
+horse.skeletal.skull,Cranium,13186,True,True,True,3D target only,Pending
+horse.skeletal.mandible,Mandibula,3068,True,True,True,3D target only,Pending
+horse.skeletal.mandible#Corpus mandibulae,Corpus mandibulae,8700,True,True,True,Registered triangle + visual check,Pending
+horse.skeletal.mandible#Processus coronoideus,Processus coronoideus,1824,True,True,True,Registered triangle + visual check,Pending
+horse.skeletal.mandible#Ramus mandibulae,Ramus mandibulae,1865,True,True,True,Registered triangle + visual check,Pending
+horse.skeletal.mandible#Angulus mandibulae,Angulus mandibulae,200,True,True,True,Registered triangle + visual check,Pending
+horse.skeletal.skull#Corpus maxillae,Corpus maxillae,17201,True,True,True,Registered triangle + visual check,Pending
+horse.visceral.heart,Cor,534,True,True,True,3D target only,Pending
+horse.visceral.orbitofrontal-region,Orbitofrontal region,6080,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.frontal-region,Frontal region,11412,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.retrosplenial-cortex,Retrosplenial cortex,5483,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.occipital-region,Occipital region,8883,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.parahippocampal-cortex,Parahippocampal cortex,13022,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.postcentral-region,Postcentral region,10960,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.precentral-gyrus,Precentral gyrus,10760,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.primary-somatosensorial-area,Primary somatosensorial area,11996,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.superior-temporal-region,Superior temporal region,11002,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.thalamus,Thalamus,13223,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.olfactory-bulb,Olfactory bulb,11086,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cerebellum,Cerebellum,35562,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.amygdala,Amygdala,3824,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.hippocampus,Hippocampus,9309,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.putamen,Putamen,5590,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.caudate,Caudate,14051,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.hypothalamic-nuclei,Hypothalamic nuclei,2929,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.fornix,Fornix,3830,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.nucleus-accumbens,Nucleus accumbens,1559,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.corpus-callosum,Corpus callosum,5692,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.preoptic-hypothalamic-area,Preoptic hypothalamic area,720,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.striatum,Striatum,10736,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.arbor-vitae,Arbor vitae,17722,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.medulla-oblongata,Medulla oblongata,15144,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.pons,Pons,4909,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.midbrain,Midbrain,12384,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.3rd-ventricle,3rd ventricle,1645,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.lateral-ventricles,Lateral ventricles,13058,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.internal-capsule,Internal capsule,5451,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-amygdala,Amygdala,1097,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-caudate-nuclei,Caudate nuclei,3780,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-corpus-callosum,Corpus callosum,9310,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-fornix,Fornix,2476,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-globus-pallidus,Globus pallidus,574,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-hypothalamus,Hypothalamus,1069,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-left-hippocampus,Left hippocampus,2626,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-medulla-oblongata,Medulla oblongata,6608,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-mesencephalon,Mesencephalon,6286,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-olfactory-bulbs,Olfactory bulbs,6424,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-optic-pathway,Optic pathway,811,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-pineal-gland,Pineal gland,150,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-pons,Pons,4432,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-right-hippocampus,Right hippocampus,2969,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-rostral-commissure,Rostral commissure,248,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cornell-thalamus,Thalamus,6864,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.anterior-cingulate-region,Anterior cingulate region,4581,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.angular-region,Angular region,11808,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.anteromedial-cingulate-region,Anteromedial cingulate region,4552,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.anterior-insular-region,Anterior insular region,9869,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.cuneus-precuneus,Cuneus/precuneus,5717,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.anterior-supramarginal-region,Anterior supramarginal region,9112,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.frontal-anteromedial-region,Frontal anteromedial region,4916,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.caudoposterior-cingulate-region,Caudoposterior cingulate region,14951,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.frontal-anterolateral-region,Frontal anterolateral region,10768,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.posterior-cingulate-region,Posterior cingulate region,5128,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.posteromedial-cingulate-region,Posteromedial cingulate region,5723,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.inferior-frontal-region,Inferior frontal region,9247,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.inferior-temporal-region,Inferior temporal region,11276,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.superior-frontal-region,Superior frontal region,4688,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.medial-insular-region,Medial insular region,9825,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.middle-frontal-region,Middle frontal region,11589,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.paracentral-lobule,Paracentral lobule,11316,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.parietal-operculum-region,Parietal operculum region,10507,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.posterior-insular-region,Posterior insular region,10875,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.posterior-supramarginal-region,Posterior supramarginal region,12158,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.secondary-somatosensorial-area,Secondary somatosensorial area,9893,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.supraparietal-region,Supraparietal region,9166,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.periaqueductal-grey-substance,Periaqueductal grey substance,3112,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.optical-pathways,Optical pathways,1384,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.lateral-septum,Lateral septum,265,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.white-matter-bundles,White matter bundles,141175,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.nucleus-of-vertical-limb-of-diagonal-band,Nucleus of vertical limb of diagonal band,822,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.septum,Septum,1019,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.anterior-commissure,Anterior commissure,155,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.central-canal,Central canal,2799,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.subfornical-organ,Subfornical organ,189,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.stria-terminalis,Stria terminalis,1063,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.rhinocele,Rhinocele,372,True,True,True,MRI mask within 0.87 voxels,Pending
+horse.visceral.large-colon,Colon ascendens,344,True,True,True,3D target only,Pending
+mini.skeletal.C6.Female,Vertebra cervicalis 6,21244,True,True,True,3D target only,Pending
+mini.skeletal.C7.Female,Vertebra cervicalis 7,15923,True,True,True,3D target only,Pending
+mini.skeletal.L5.Female,Vertebra lumbalis 5,23618,True,True,True,3D target only,Pending
+mini.skeletal.L6.Female,Vertebra lumbalis 6,24757,True,True,True,3D target only,Pending
+mini.skeletal.T4.Female,Vertebra thoracica 4,8006,True,True,True,3D target only,Pending
+mini.skeletal.T5.Female,Vertebra thoracica 5,21161,True,True,True,3D target only,Pending
+mini.skeletal.C6.Male,Vertebra cervicalis 6,14055,True,True,True,3D target only,Pending
+mini.skeletal.C7.Male,Vertebra cervicalis 7,7818,True,True,True,3D target only,Pending
+mini.skeletal.L5.Male,Vertebra lumbalis 5,16282,True,True,True,3D target only,Pending
+mini.skeletal.L6.Male,Vertebra lumbalis 6,11073,True,True,True,3D target only,Pending
+mini.skeletal.T4.Male,Vertebra thoracica 4,15197,True,True,True,3D target only,Pending
+mini.skeletal.T5.Male,Vertebra thoracica 5,16104,True,True,True,3D target only,Pending
+mini.visceral.GM,Grey matter,52373,True,True,True,MRI mask within 0.87 voxels,Pending
+mini.visceral.WM,White matter,32303,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-caudate,Caudate,3824,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-cerebellum,Cerebellum,10806,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-cerebral-aqueduct,Cerebral aqueduct,492,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-corpus-callosum,Corpus callosum,5075,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-fourth-ventricle,Fourth ventricle,298,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-hypothalamus,Hypothalamus,1688,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-internal-capsule,Internal capsule,13736,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-lateral-ventricle,Lateral ventricle,10164,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-left-cortex,Left cortex,37199,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-left-hippocampus,Left hippocampus,3871,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-medulla-oblongata,Medulla oblongata,5330,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-midbrain,Midbrain,5524,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-olfactory-bulb,Olfactory bulb,7409,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-pons,Pons,4810,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-putamen-and-globus-pallidus,Putamen and globus pallidus,5451,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-right-cortex,Right cortex,36359,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-right-hippocampus,Right hippocampus,3757,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-thalamus,Thalamus,5086,True,True,True,MRI mask within 0.87 voxels,Pending
+piglet.visceral.illinois-third-ventricle,Third ventricle,1172,True,True,True,MRI mask within 0.87 voxels,Pending
+swine.visceral.pulmonary,Pulmonary Branch,344,True,True,True,MicroCT traced outline,Pending
+swine.visceral.laryngeal,Recurrent Laryngeal Branch,872,True,True,True,MicroCT traced outline,Pending

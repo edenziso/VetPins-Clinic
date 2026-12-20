@@ -299,15 +299,20 @@ public partial class VetPins
             }
         }
     }
+    // Bone coordinates are metres. Fit the camera to the specimen without resizing its mesh.
+    // Other packs retain their original display normalization (some use atlas voxel space).
+    float ViewUnit => layer == 0 ? fit / 3f : 1f;
+
     void Pose()
     {
         world.gameObject.SetActive(true);
         cam.enabled = true;
         var rot = manual * Quaternion.Euler(tilt, orbit, 0);
-        world.localScale = Vector3.one * (3 / fit);
+        float scale = layer == 0 ? 1f : 3f / fit;
+        world.localScale = Vector3.one * scale;
         world.rotation = rot;
-        world.position = -(rot * center) * (3 / fit);
-        cam.transform.position = new(-pan.x * .01f / mag, pan.y * .01f / mag, -12);
-        cam.orthographicSize = 3 / mag;
+        world.position = -(rot * center) * scale;
+        cam.transform.position = new(-pan.x * .01f * ViewUnit / mag, pan.y * .01f * ViewUnit / mag, -12);
+        cam.orthographicSize = 3f * ViewUnit / mag;
     }
 }

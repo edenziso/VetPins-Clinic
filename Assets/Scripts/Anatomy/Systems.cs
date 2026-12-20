@@ -76,7 +76,7 @@ public partial class VetPins
                                             .OrderBy(q => Random.value)
                                             .Take(9))
                                 .ToList()
-                          : list.GroupBy(q => q.nav)
+                          : list.Where(q => items.ContainsKey(q.id)).GroupBy(q => q.nav)
                                 .Select(a => a.First())
                                 .OrderBy(p => Random.value)
                                 .Take(10)

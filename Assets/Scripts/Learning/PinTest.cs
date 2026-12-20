@@ -40,10 +40,15 @@ public partial class VetPins
                                      region = bone.region });
         }
         LoadAnswerNames(items.Values);
+        // Keep uncertain models available for study, never as targets or distractors.
+        foreach (string id in PendingIdentification)
+            items.Remove(id);
     }
     bool Right(int i) => Match(answers[i], deck[i].nav);
     void StartDeck(List<Part> items, bool timed, Attempt resume = null)
     {
+        if (resume == null)
+            items = items.Where(p => this.items.ContainsKey(p.id)).ToList();
         if (items.Count == 0)
             return;
         exam = timed;
@@ -159,7 +164,7 @@ public partial class VetPins
             q.renderer.sharedMaterial = shades[0];
             Physics.SyncTransforms();
             if (q.obj.GetComponent<MeshCollider>().Raycast(ray, out var block, 60) &&
-                block.distance < Vector3.Distance(ray.origin, hit.point) + .01f)
+                block.distance < Vector3.Distance(ray.origin, hit.point) + .01f * ViewUnit)
                 q.obj.SetActive(false);
         }
         Debug.Log("Anchor " + selected.id + " triangle " + hit.triangleIndex + " local " +
@@ -491,7 +496,7 @@ public partial class VetPins
             Check(marks.ContainsKey(selected.id));
             var pos = selected.obj.transform.TransformPoint(marks[selected.id]);
             Check(Physics.Raycast(cam.ViewportPointToRay(cam.WorldToViewportPoint(pos)), out var hit, 60) &&
-                  hit.collider.gameObject == selected.obj && Vector3.Distance(hit.point, pos) < .015f);
+                  hit.collider.gameObject == selected.obj && Vector3.Distance(hit.point, pos) < .015f * ViewUnit);
             if (Detail(question))
             {
                 var fixedPoint = marks[selected.id];

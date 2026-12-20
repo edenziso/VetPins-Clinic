@@ -23,7 +23,7 @@ VetPins lets the student examine the model from another angle. The review logic 
 
 A source mesh labeled as a digital extensor was mapped to a different muscle in the derived atlas. A geometry test could confirm that the pin hit the selected mesh and still miss the naming problem.
 
-I kept seven uncertain targets out of new mixed sessions. This reduces coverage while preserving the models for inspection. The hold applies to mixed sessions. A direct lab interaction or a previously saved session can still reference those models.
+I excluded seven uncertain targets from the quiz bank. They remain visible for inspection in Study. The same filter covers question selection, review practice and distractors. Saved sessions containing a held target are ineligible for resume.
 
 To reinstate a target, obtain a species-specific reference that resolves the exact structure, have a veterinary anatomy reviewer confirm the mesh and pin, then rerun visibility and grading tests. Record the evidence alongside the [question register](audits/PinEvidence85.csv).
 

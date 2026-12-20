@@ -27,11 +27,11 @@ I connected each practice attempt to a review plan so that a missed question giv
 | Let students start immediately | A classmate can try the game from a link | Progress stays in that browser |
 | Mix species and topics in the exam | A category picker can give away part of the answer | Students use Study for focused exploration |
 | Accept equivalent names and preserve anatomical qualifiers | A valid synonym earns credit. A missing muscle head can change the answer | Accepted names need review as the bank grows |
-| Hold ambiguous targets out of mixed exams | A plausible-looking pin can still teach the wrong label | Seven muscle targets remain on hold |
+| Keep ambiguous targets out of quizzes | A plausible-looking pin can still teach the wrong label | Seven muscle targets remain on hold |
 
 ## Evidence and next steps
 
-The technical audit covered **238 pin targets**. In a separate [source review of 85 questions](docs/audits/PinEvidence85.csv), 78 remained eligible for new mixed sessions and 7 were held. These checks cover software behavior and source mapping. Independent anatomy review and student learning outcomes are still pending.
+The original technical audit covered 238 targets. A [repeat Unity check](docs/audits/PinTest231.csv) covered all **231 active targets**. See [scale and source notes](docs/sources/Scale.md). In a separate [source review of 85 questions](docs/audits/PinEvidence85.csv), 78 remained eligible for new mixed sessions and 7 were held. These checks cover software behavior and source mapping. Independent anatomy review and student learning outcomes are still pending.
 
 [How I would measure retention](docs/PRODUCT.md#how-i-would-measure-learning) · [Review logic](Assets/Scripts/Learning/Coach.cs) · [Answer matching](Assets/Scripts/Learning/AnswerNames.cs)
 

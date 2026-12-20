@@ -283,7 +283,7 @@ public partial class VetPins
             V pt = r.center + new V(pin.x - .5f, .5f - pin.y) * side;
             if (r.Contains(pt) && Physics.Raycast(cam.ViewportPointToRay(pin), out var face, 60) &&
                 face.collider.gameObject == selected.obj &&
-                Mathf.Abs(cam.WorldToViewportPoint(face.point).z - pin.z) < .015f)
+                Mathf.Abs(cam.WorldToViewportPoint(face.point).z - pin.z) < .015f * ViewUnit)
             {
                 float dir = pt.y < r.y + 66 ? -1 : 1;
                 float angle = pt.x > r.xMax - 55 ? -22 : 22;
